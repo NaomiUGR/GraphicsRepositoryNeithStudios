@@ -1,0 +1,239 @@
+#######################################################
+#CF trbl_sw1 Lord Sword
+#
+#When importing to FEditorAdv delete # and after each line.
+#######################################################
+/// - Mode 1               #Melee Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- trbl_sw1_000.png
+4 p- trbl_sw1_001.png
+4 p- trbl_sw1_002.png
+4 p- trbl_sw1_003.png
+C1B                               #Play quick "heavy step" SFE
+4 p- trbl_sw1_004.png
+4 p- trbl_sw1_005.png
+4 p- trbl_sw1_006.png
+12 p- trbl_sw1_007.png
+C04                               #Prepare HP depletion routine; needed to animate return to standing frame after hit
+C22                               #Play short sword swinging SFE
+4 p- trbl_sw1_008.png
+SCF                               #Sound 207 SE:Sword unsheathing 2  @C85_37
+3 p- trbl_sw1_009.png
+C1F                               #Play hit SFE (sounds like Eliwood with sword's hit)
+2 p- trbl_sw1_010.png
+2 p- trbl_sw1_011.png
+C1F                               #Play hit SFE (sounds like Eliwood with sword's hit)
+2 p- trbl_sw1_012.png
+C1F                               #Play hit SFE (sounds like Eliwood with sword's hit)
+2 p- trbl_sw1_013.png
+2 p- trbl_sw1_014.png
+C1F                               #Play hit SFE (sounds like Eliwood with sword's hit)
+2 p- trbl_sw1_015.png
+C1F                               #Play hit SFE (sounds like Eliwood with sword's hit)
+2 p- trbl_sw1_016.png
+2 p- trbl_sw1_017.png
+C1F                               #Play hit SFE (sounds like Eliwood with sword's hit)
+2 p- trbl_sw1_018.png
+C1A                               #Normal hit
+C1F                               #Play hit SFE (sounds like Eliwood with sword's hit)
+4 p- trbl_sw1_007.png
+C01                               #NOP
+4 p- trbl_sw1_019.png
+C1B                               #Play quick "heavy step" SFE
+4 p- trbl_sw1_020.png
+4 p- trbl_sw1_021.png
+4 p- trbl_sw1_022.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- trbl_sw1_023.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 3               #Melee Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- trbl_sw1_000.png
+4 p- trbl_sw1_001.png
+4 p- trbl_sw1_024.png
+4 p- trbl_sw1_025.png
+C1B                               #Play quick "heavy step" SFE
+4 p- trbl_sw1_026.png
+4 p- trbl_sw1_027.png
+4 p- trbl_sw1_028.png
+4 p- trbl_sw1_029.png
+16 p- trbl_sw1_029.png
+C04                               #Prepare HP depletion routine; needed to animate return to standing frame after hit
+SCF                               #Sound 207 SE:Sword unsheathing 2  @C85_37
+4 p- trbl_sw1_030.png
+4 p- trbl_sw1_031.png
+4 p- trbl_sw1_032.png
+4 p- trbl_sw1_033.png
+4 p- trbl_sw1_034.png
+C15                               #Slight vibration of screen
+C21                               #Play hit SFE (sounds like Knight Lord with sword's hit)
+3 p- trbl_sw1_035.png
+3 p- trbl_sw1_036.png
+C21                               #Play hit SFE (sounds like Knight Lord with sword's hit)
+C15                               #Slight vibration of screen
+3 p- trbl_sw1_037.png
+3 p- trbl_sw1_038.png
+C21                               #Play hit SFE (sounds like Knight Lord with sword's hit)
+C15                               #Slight vibration of screen
+3 p- trbl_sw1_039.png
+3 p- trbl_sw1_040.png
+C21                               #Play hit SFE (sounds like Knight Lord with sword's hit)
+C15                               #Slight vibration of screen
+3 p- trbl_sw1_041.png
+3 p- trbl_sw1_042.png
+C21                               #Play hit SFE (sounds like Knight Lord with sword's hit)
+C15                               #Slight vibration of screen
+3 p- trbl_sw1_043.png
+24 p- trbl_sw1_044.png
+C22                               #Play short sword swinging SFE
+4 p- trbl_sw1_045.png
+C22                               #Play short sword swinging SFE
+4 p- trbl_sw1_046.png
+4 p- trbl_sw1_047.png
+4 p- trbl_sw1_048.png
+4 p- trbl_sw1_049.png
+4 p- trbl_sw1_050.png
+S02D0                               #Sound 720 SE:Eliwood's sword shining @C85_44
+4 p- trbl_sw1_051.png
+3 p- trbl_sw1_052.png
+3 p- trbl_sw1_053.png
+3 p- trbl_sw1_054.png
+4 p- trbl_sw1_055.png
+15 p- trbl_sw1_056.png
+4 p- trbl_sw1_057.png
+C21                               #Play hit SFE (sounds like Knight Lord with sword's hit)
+C0C                               #Critical hit
+12 p- trbl_sw1_058.png
+4 p- trbl_sw1_059.png
+4 p- trbl_sw1_060.png
+4 p- trbl_sw1_061.png
+4 p- trbl_sw1_062.png
+4 p- trbl_sw1_063.png
+4 p- trbl_sw1_064.png
+4 p- trbl_sw1_065.png
+C01                               #NOP
+4 p- trbl_sw1_066.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+4 p- trbl_sw1_067.png
+1 p- trbl_sw1_023.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 5               #Ranged Animation 
+C03                               #Start attack animation; need 07 right after this.
+1 p- trbl_sw1_000.png
+4 p- trbl_sw1_001.png
+4 p- trbl_sw1_002.png
+4 p- trbl_sw1_003.png
+C1B                               #Play quick "heavy step" SFE
+4 p- trbl_sw1_004.png
+4 p- trbl_sw1_005.png
+4 p- trbl_sw1_006.png
+4 p- trbl_sw1_007.png
+C07                               #Start attack animation; need 03 right before this.
+C22                               #Play short sword swinging SFE
+C05                               #Call spell associated with equipped weapon
+5 p- trbl_sw1_008.png
+4 p- trbl_sw1_068.png
+4 p- trbl_sw1_069.png
+3 p- trbl_sw1_007.png
+C01                               #NOP
+C1B                               #Play quick "heavy step" SFE
+3 p- trbl_sw1_020.png
+3 p- trbl_sw1_021.png
+3 p- trbl_sw1_022.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- trbl_sw1_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 6               #Ranged Critical Animation
+C07                               #Start attack animation; need 03 right before this.
+C03                               #Start attack animation; need 07 right after this.
+1 p- trbl_sw1_000.png
+4 p- trbl_sw1_001.png
+4 p- trbl_sw1_024.png
+4 p- trbl_sw1_025.png
+C1B                               #Play quick "heavy step" SFE
+4 p- trbl_sw1_026.png
+4 p- trbl_sw1_027.png
+4 p- trbl_sw1_028.png
+15 p- trbl_sw1_029.png
+SCF                               #Sound 207 SE:Sword unsheathing 2  @C85_37
+4 p- trbl_sw1_030.png
+4 p- trbl_sw1_031.png
+4 p- trbl_sw1_032.png
+4 p- trbl_sw1_034.png
+C15                               #Slight vibration of screen
+3 p- trbl_sw1_070.png
+C21                               #Play hit SFE (sounds like Knight Lord with sword's hit)
+3 p- trbl_sw1_071.png
+C15                               #Slight vibration of screen
+C21                               #Play hit SFE (sounds like Knight Lord with sword's hit)
+3 p- trbl_sw1_072.png
+C21                               #Play hit SFE (sounds like Knight Lord with sword's hit)
+3 p- trbl_sw1_073.png
+C15                               #Slight vibration of screen
+C21                               #Play hit SFE (sounds like Knight Lord with sword's hit)
+3 p- trbl_sw1_074.png
+C21                               #Play hit SFE (sounds like Knight Lord with sword's hit)
+C05                               #Call spell associated with equipped weapon
+3 p- trbl_sw1_075.png
+4 p- trbl_sw1_044.png
+C01                               #NOP
+4 p- trbl_sw1_045.png
+C1B                               #Play quick "heavy step" SFE
+C22                               #Play short sword swinging SFE
+4 p- trbl_sw1_046.png
+4 p- trbl_sw1_066.png
+4 p- trbl_sw1_067.png
+4 p- trbl_sw1_022.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- trbl_sw1_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 7               #Dodge Melee Attack
+C02                               #Start of dodge
+1 p- trbl_sw1_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- trbl_sw1_076.png
+3 p- trbl_sw1_001.png
+C01                               #NOP
+1 p- trbl_sw1_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 8               #Dodge Ranged Attack
+C02                               #Start of dodge
+1 p- trbl_sw1_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- trbl_sw1_076.png
+3 p- trbl_sw1_001.png
+C01                               #NOP
+1 p- trbl_sw1_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 9               #Equiped with Melee Weapon
+1 p- trbl_sw1_023.png
+C01                               #NOP
+~~~
+/// - Mode 10               #Standing motions
+1 p- trbl_sw1_023.png
+C01                               #NOP
+~~~
+/// - Mode 11               #Equiped with Ranged weapon
+1 p- trbl_sw1_023.png
+C01                               #NOP
+~~~
+/// - Mode 12               #Attack Missed Animation
+C03                               #Start attack animation; need 07 right after this.
+1 p- trbl_sw1_023.png
+C07                               #Start attack animation; need 03 right before this.
+C1B                               #Play quick "heavy step" SFE
+C04                               #Prepare HP depletion routine; needed to animate return to standing frame after hit
+C01                               #NOP
+C22                               #Play short sword swinging SFE
+C06                               #Begin opponent's turn after hit.next code 0D.
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - End of animation

@@ -1,0 +1,169 @@
+#######################################################
+#BE HarpyMagic Harpy Item
+#
+#When importing to FEditorAdv delete # and after each line.
+#######################################################
+/// - Mode 1               #Melee Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- HarpyMagic_000.png
+6 p- HarpyMagic_001.png
+C23                               #Play shorter sword swinging SFE
+3 p- HarpyMagic_002.png
+3 p- HarpyMagic_003.png
+12 p- HarpyMagic_004.png
+C23                               #Play shorter sword swinging SFE
+3 p- HarpyMagic_005.png
+C05                               #Call spell associated with equipped weapon
+1 p- HarpyMagic_006.png
+C01                               #NOP
+3 p- HarpyMagic_007.png
+3 p- HarpyMagic_008.png
+3 p- HarpyMagic_009.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- HarpyMagic_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 3               #Melee Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- HarpyMagic_000.png
+6 p- HarpyMagic_001.png
+C23                               #Play shorter sword swinging SFE
+3 p- HarpyMagic_002.png
+3 p- HarpyMagic_003.png
+C4A                               #Play valkyrie's magic charging SFE
+3 p- HarpyMagic_010.png
+3 p- HarpyMagic_011.png
+3 p- HarpyMagic_004.png
+3 p- HarpyMagic_012.png
+3 p- HarpyMagic_004.png
+3 p- HarpyMagic_013.png
+3 p- HarpyMagic_004.png
+3 p- HarpyMagic_014.png
+3 p- HarpyMagic_004.png
+6 p- HarpyMagic_014.png
+C23                               #Play shorter sword swinging SFE
+3 p- HarpyMagic_015.png
+C05                               #Call spell associated with equipped weapon
+1 p- HarpyMagic_006.png
+C01                               #NOP
+3 p- HarpyMagic_007.png
+3 p- HarpyMagic_008.png
+3 p- HarpyMagic_009.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- HarpyMagic_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 5               #Ranged Animation 
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- HarpyMagic_000.png
+6 p- HarpyMagic_001.png
+C23                               #Play shorter sword swinging SFE
+3 p- HarpyMagic_002.png
+3 p- HarpyMagic_003.png
+12 p- HarpyMagic_004.png
+C23                               #Play shorter sword swinging SFE
+3 p- HarpyMagic_005.png
+C05                               #Call spell associated with equipped weapon
+1 p- HarpyMagic_006.png
+C01                               #NOP
+3 p- HarpyMagic_007.png
+3 p- HarpyMagic_008.png
+3 p- HarpyMagic_009.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- HarpyMagic_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 6               #Ranged Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- HarpyMagic_000.png
+6 p- HarpyMagic_001.png
+C23                               #Play shorter sword swinging SFE
+3 p- HarpyMagic_002.png
+3 p- HarpyMagic_003.png
+C4A                               #Play valkyrie's magic charging SFE
+3 p- HarpyMagic_010.png
+3 p- HarpyMagic_011.png
+3 p- HarpyMagic_004.png
+3 p- HarpyMagic_012.png
+3 p- HarpyMagic_004.png
+3 p- HarpyMagic_013.png
+3 p- HarpyMagic_004.png
+3 p- HarpyMagic_014.png
+3 p- HarpyMagic_004.png
+6 p- HarpyMagic_014.png
+C23                               #Play shorter sword swinging SFE
+3 p- HarpyMagic_015.png
+C05                               #Call spell associated with equipped weapon
+1 p- HarpyMagic_006.png
+C01                               #NOP
+3 p- HarpyMagic_007.png
+3 p- HarpyMagic_008.png
+3 p- HarpyMagic_009.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- HarpyMagic_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 7               #Dodge Melee Attack
+C02                               #Start of dodge
+1 p- HarpyMagic_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+2 p- HarpyMagic_016.png
+2 p- HarpyMagic_017.png
+1 p- HarpyMagic_018.png
+C01                               #NOP
+2 p- HarpyMagic_019.png
+3 p- HarpyMagic_020.png
+1 p- HarpyMagic_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 8               #Dodge Ranged Attack
+C02                               #Start of dodge
+1 p- HarpyMagic_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+2 p- HarpyMagic_016.png
+2 p- HarpyMagic_017.png
+1 p- HarpyMagic_018.png
+C01                               #NOP
+2 p- HarpyMagic_019.png
+3 p- HarpyMagic_020.png
+1 p- HarpyMagic_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 9               #Equiped with Melee Weapon
+1 p- HarpyMagic_000.png
+C01                               #NOP
+~~~
+/// - Mode 10               #Standing motions
+1 p- HarpyMagic_000.png
+C01                               #NOP
+~~~
+/// - Mode 11               #Equiped with Ranged weapon
+1 p- HarpyMagic_000.png
+C01                               #NOP
+~~~
+/// - Mode 12               #Attack Missed Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- HarpyMagic_000.png
+6 p- HarpyMagic_001.png
+C23                               #Play shorter sword swinging SFE
+3 p- HarpyMagic_002.png
+3 p- HarpyMagic_003.png
+12 p- HarpyMagic_004.png
+C23                               #Play shorter sword swinging SFE
+3 p- HarpyMagic_005.png
+C05                               #Call spell associated with equipped weapon
+1 p- HarpyMagic_006.png
+C01                               #NOP
+3 p- HarpyMagic_007.png
+3 p- HarpyMagic_008.png
+3 p- HarpyMagic_009.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- HarpyMagic_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - End of animation

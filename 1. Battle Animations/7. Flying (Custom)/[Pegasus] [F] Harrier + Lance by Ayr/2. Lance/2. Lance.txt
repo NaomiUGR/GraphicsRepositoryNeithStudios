@@ -1,0 +1,291 @@
+#######################################################
+#03 lorf_sw1 ロード 剣
+#
+#FEditorAdvにインポートする時には各行の#以降を削除してください。
+#######################################################
+/// - Mode 1               #至近攻撃のヒット時のモーション
+C03                               #攻撃モーション開始 この後に07が来る
+C07                               #攻撃モーション開始 この前に03が来る
+1 p- Lance_000.png
+C23                               #剣を振る音　小さい
+3 p- Lance_001.png
+2 p- Lance_002.png
+C25                               #ブンという音
+7 p- Lance_003.png
+7 p- Lance_004.png
+7 p- Lance_005.png
+C25                               #ブンという音
+5 p- Lance_006.png
+2 p- Lance_007.png
+3 p- Lance_008.png
+3 p- Lance_009.png
+C25                               #ブンという音
+15 p- Lance_010.png
+C23                               #剣を振る音　小さい
+C04                               #魔法攻撃が命中した時に、HPを減らす準備をする。命中後に立ちモーションへ戻す必要あり。
+3 p- Lance_011.png
+C1A                               #ノーマルヒット
+C23                               #剣を振る音　小さい
+C1F                               #クリティカル効果音
+4 p- Lance_012.png
+4 p- Lance_013.png
+C01                               #NOP
+C25                               #ブンという音
+3 p- Lance_014.png
+2 p- Lance_015.png
+1 p- Lance_016.png
+C35                               #翼の音の再生
+3 p- Lance_017.png
+3 p- Lance_018.png
+2 p- Lance_019.png
+2 p- Lance_020.png
+2 p- Lance_021.png
+2 p- Lance_022.png
+2 p- Lance_023.png
+2 p- Lance_024.png
+2 p- Lance_025.png
+1 p- Lance_026.png
+C25                               #ブンという音
+2 p- Lance_027.png
+2 p- Lance_028.png
+C06                               #攻撃アニメ終了 後に0Dが来る
+3 p- Lance_000.png
+C0D                               #攻撃アニメ終了 前に06が来る
+~~~
+/// - Mode 3               #至近攻撃必殺時のモーション
+C03                               #攻撃モーション開始 この後に07が来る
+C07                               #攻撃モーション開始 この前に03が来る
+1 p- Lance_000.png
+C22                               #Play short sword swinging SFE
+3 p- Lance_001.png
+C25                               #ブンという音
+2 p- Lance_002.png
+7 p- Lance_003.png
+C35                               #Long Wing Flap
+6 p- Lance_030.png
+C25                               #Short Wing Flap
+2 p- Lance_031.png
+3 p- Lance_032.png
+1 p- Lance_033.png
+2 p- Lance_030.png
+C38                               #Heavy Spear Spin
+2 p- Lance_031.png
+3 p- Lance_032.png
+1 p- Lance_033.png
+2 p- Lance_030.png
+C38                               #Heavy Spear Spin
+2 p- Lance_031.png
+3 p- Lance_032.png
+1 p- Lance_033.png
+2 p- Lance_030.png
+C25                               #Short Wing Flap
+7 p- Lance_004.png
+2 p- Lance_005.png
+6 p- Lance_010.png
+SF6                               #Shaman Charging
+3 p- Lance_038.png
+3 p- Lance_039.png
+2 p- Lance_040.png
+2 p- Lance_041.png
+2 p- Lance_042.png
+2 p- Lance_043.png
+2 p- Lance_044.png
+2 p- Lance_045.png
+2 p- Lance_046.png
+2 p- Lance_047.png
+2 p- Lance_048.png
+2 p- Lance_049.png
+2 p- Lance_050.png
+2 p- Lance_051.png
+2 p- Lance_052.png
+2 p- Lance_053.png
+2 p- Lance_054.png
+2 p- Lance_055.png
+12 p- Lance_056.png
+10 p- Lance_057.png
+C23                               #剣を振る音　小さい
+C04                               #魔法攻撃が命中した時に、HPを減らす準備をする。命中後に立ちモーションへ戻す必要あり。
+3 p- Lance_058.png
+C0C                               #クリティカルヒット
+C24                               #剣で空を切る音
+C21                               #クリティカル効果音
+5 p- Lance_059.png
+4 p- Lance_060.png
+C01                               #NOP
+C25                               #ブンという音
+3 p- Lance_014.png
+2 p- Lance_015.png
+1 p- Lance_016.png
+C35                               #翼の音の再生
+3 p- Lance_017.png
+3 p- Lance_018.png
+2 p- Lance_019.png
+2 p- Lance_020.png
+2 p- Lance_021.png
+2 p- Lance_022.png
+2 p- Lance_023.png
+2 p- Lance_024.png
+2 p- Lance_025.png
+1 p- Lance_026.png
+C25                               #ブンという音
+2 p- Lance_027.png
+2 p- Lance_028.png
+C06                               #攻撃アニメ終了 後に0Dが来る
+3 p- Lance_000.png
+C0D                               #攻撃アニメ終了 前に06が来る
+~~~
+/// - Mode 5               #間接攻撃時のモーション
+C03                               #攻撃モーション開始 この後に07が来る
+C07                               #攻撃モーション開始 この前に03が来る
+1 p- Lance_000.png
+C23                               #剣を振る音　小さい
+3 p- Lance_001.png
+2 p- Lance_002.png
+C25                               #ブンという音
+8 p- Lance_003.png
+6 p- Lance_081.png
+C25                               #ブンという音
+6 p- Lance_082.png
+6 p- Lance_081.png
+14 p- Lance_084.png
+C23                               #剣を振る音　小さい
+3 p- Lance_085.png
+C05                               #魔法の呼び出し
+2 p- Lance_086.png
+C01                               #NOP
+C23                               #剣を振る音　小さい
+2 p- Lance_087.png
+2 p- Lance_003.png
+2 p- Lance_002.png
+2 p- Lance_001.png
+C06                               #攻撃アニメ終了 後に0Dが来る
+2 p- Lance_000.png
+C0D                               #攻撃アニメ終了 前に06が来る
+~~~
+/// - Mode 6               #間接攻撃必殺時のモーション
+C03                               #攻撃モーション開始 この後に07が来る
+C07                               #攻撃モーション開始 この前に03が来る
+1 p- Lance_000.png
+C22                               #Play short sword swinging SFE
+3 p- Lance_001.png
+C25                               #ブンという音
+2 p- Lance_002.png
+7 p- Lance_003.png
+C35                               #Long Wing Flap
+6 p- Lance_030.png
+C25                               #Short Wing Flap
+2 p- Lance_031.png
+3 p- Lance_032.png
+1 p- Lance_033.png
+2 p- Lance_030.png
+C38                               #Heavy Spear Spin
+2 p- Lance_031.png
+3 p- Lance_032.png
+1 p- Lance_033.png
+2 p- Lance_030.png
+C38                               #Heavy Spear Spin
+2 p- Lance_031.png
+3 p- Lance_032.png
+C35                               #翼の音の再生
+6 p- Lance_081.png
+C25                               #ブンという音
+6 p- Lance_082.png
+6 p- Lance_081.png
+14 p- Lance_084.png
+C23                               #剣を振る音　小さい
+3 p- Lance_085.png
+C05                               #魔法の呼び出し
+2 p- Lance_086.png
+C01                               #NOP
+C23                               #剣を振る音　小さい
+2 p- Lance_087.png
+2 p- Lance_003.png
+2 p- Lance_002.png
+2 p- Lance_001.png
+C06                               #攻撃アニメ終了 後に0Dが来る
+2 p- Lance_000.png
+C0D                               #攻撃アニメ終了 前に06が来る
+~~~
+/// - Mode 7               #被至近攻撃回避時のモーション
+C02                               #回避モーションの始め
+4 p- Lance_000.png
+2 p- Lance_001.png
+C0E                               #回避フレームの開始。棒立ちフレームの後にこのコマンドを入れてください。
+3 p- Lance_121.png
+C01                               #NOP
+2 p- Lance_001.png
+3 p- Lance_000.png
+C0D                               #攻撃アニメ終了 前に06が来る
+~~~
+/// - Mode 8               #被間接攻撃回避時のモーション
+C02                               #回避モーションの始め
+4 p- Lance_000.png
+2 p- Lance_001.png
+C0E                               #回避フレームの開始。棒立ちフレームの後にこのコマンドを入れてください。
+3 p- Lance_121.png
+C01                               #NOP
+2 p- Lance_001.png
+3 p- Lance_000.png
+C0D                               #攻撃アニメ終了 前に06が来る
+~~~
+/// - Mode 9               #至近時棒立ちモーション
+1 p- Lance_000.png
+C01                               #NOP
+~~~
+/// - Mode 10               #棒立ちモーション
+1 p- Lance_000.png
+C01                               #NOP
+~~~
+/// - Mode 11               #間接時棒立ちモーション
+1 p- Lance_000.png
+C01                               #NOP
+~~~
+/// - Mode 12               #攻撃ミス時のモーション
+C03                               #攻撃モーション開始 この後に07が来る
+C07                               #攻撃モーション開始 この前に03が来る
+1 p- Lance_000.png
+C23                               #剣を振る音　小さい
+3 p- Lance_001.png
+2 p- Lance_002.png
+C25                               #ブンという音
+7 p- Lance_003.png
+7 p- Lance_004.png
+7 p- Lance_005.png
+C25                               #ブンという音
+5 p- Lance_006.png
+2 p- Lance_007.png
+3 p- Lance_008.png
+3 p- Lance_009.png
+C25                               #ブンという音
+15 p- Lance_010.png
+C23                               #Short Sword Swing
+C04                               #魔法攻撃が命中した時に、HPを減らす準備をする。命中後に立ちモーションへ戻す必要あり。
+3 p- Lance_011.png
+C23                               #剣を振る音　小さい
+4 p- Lance_012.png
+4 p- Lance_013.png
+C24                               #Sword Swinging Air
+C01                               #NOP
+C25                               #ブンという音
+3 p- Lance_014.png
+2 p- Lance_015.png
+1 p- Lance_016.png
+C35                               #翼の音の再生
+3 p- Lance_017.png
+3 p- Lance_018.png
+2 p- Lance_019.png
+2 p- Lance_020.png
+2 p- Lance_021.png
+2 p- Lance_022.png
+2 p- Lance_023.png
+2 p- Lance_024.png
+2 p- Lance_025.png
+1 p- Lance_026.png
+C25                               #ブンという音
+2 p- Lance_027.png
+2 p- Lance_028.png
+C06                               #攻撃アニメ終了 後に0Dが来る
+3 p- Lance_000.png
+C0D                               #攻撃アニメ終了 前に06が来る
+~~~
+/// - End of animation

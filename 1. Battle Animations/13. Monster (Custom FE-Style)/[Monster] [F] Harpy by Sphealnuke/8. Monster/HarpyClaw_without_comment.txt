@@ -1,0 +1,246 @@
+/// - Mode 1
+C03
+C07
+1 p- HarpyClaw_000.png
+6 p- HarpyClaw_001.png
+6 p- HarpyClaw_002.png
+6 p- HarpyClaw_003.png
+3 p- HarpyClaw_004.png
+9 p- HarpyClaw_005.png
+3 p- HarpyClaw_006.png
+C25
+6 p- HarpyClaw_007.png
+3 p- HarpyClaw_008.png
+6 p- HarpyClaw_009.png
+6 p- HarpyClaw_010.png
+6 p- HarpyClaw_011.png
+6 p- HarpyClaw_012.png
+6 p- HarpyClaw_013.png
+6 p- HarpyClaw_014.png
+C25
+3 p- HarpyClaw_015.png
+6 p- HarpyClaw_016.png
+3 p- HarpyClaw_017.png
+6 p- HarpyClaw_018.png
+C04
+2 p- HarpyClaw_019.png
+C24
+2 p- HarpyClaw_020.png
+C1A
+C1F
+1 p- HarpyClaw_021.png
+C01
+6 p- HarpyClaw_022.png
+3 p- HarpyClaw_023.png
+C35
+3 p- HarpyClaw_024.png
+3 p- HarpyClaw_025.png
+6 p- HarpyClaw_026.png
+6 p- HarpyClaw_027.png
+3 p- HarpyClaw_028.png
+3 p- HarpyClaw_029.png
+3 p- HarpyClaw_030.png
+6 p- HarpyClaw_031.png
+3 p- HarpyClaw_032.png
+6 p- HarpyClaw_033.png
+C06
+1 p- HarpyClaw_000.png
+C0D
+~~~
+/// - Mode 3
+C03
+C07
+1 p- HarpyClaw_000.png
+6 p- HarpyClaw_034.png
+6 p- HarpyClaw_035.png
+6 p- HarpyClaw_036.png
+3 p- HarpyClaw_037.png
+3 p- HarpyClaw_038.png
+3 p- HarpyClaw_039.png
+3 p- HarpyClaw_040.png
+3 p- HarpyClaw_041.png
+3 p- HarpyClaw_042.png
+3 p- HarpyClaw_043.png
+C25
+3 p- HarpyClaw_044.png
+9 p- HarpyClaw_005.png
+3 p- HarpyClaw_006.png
+C25
+6 p- HarpyClaw_007.png
+3 p- HarpyClaw_008.png
+6 p- HarpyClaw_009.png
+6 p- HarpyClaw_010.png
+6 p- HarpyClaw_011.png
+6 p- HarpyClaw_012.png
+6 p- HarpyClaw_013.png
+6 p- HarpyClaw_014.png
+C25
+3 p- HarpyClaw_015.png
+6 p- HarpyClaw_045.png
+C44
+3 p- HarpyClaw_046.png
+3 p- HarpyClaw_047.png
+3 p- HarpyClaw_048.png
+3 p- HarpyClaw_049.png
+C04
+2 p- HarpyClaw_019.png
+C24
+2 p- HarpyClaw_020.png
+C0C
+C1F
+1 p- HarpyClaw_021.png
+C01
+6 p- HarpyClaw_022.png
+3 p- HarpyClaw_023.png
+C35
+3 p- HarpyClaw_024.png
+3 p- HarpyClaw_025.png
+6 p- HarpyClaw_026.png
+6 p- HarpyClaw_027.png
+3 p- HarpyClaw_028.png
+3 p- HarpyClaw_029.png
+3 p- HarpyClaw_030.png
+6 p- HarpyClaw_031.png
+3 p- HarpyClaw_032.png
+6 p- HarpyClaw_033.png
+C06
+1 p- HarpyClaw_000.png
+C0D
+~~~
+/// - Mode 5
+C03
+C07
+1 p- HarpyClaw_000.png
+6 p- HarpyClaw_050.png
+C23
+3 p- HarpyClaw_051.png
+3 p- HarpyClaw_052.png
+12 p- HarpyClaw_053.png
+C23
+3 p- HarpyClaw_054.png
+C05
+1 p- HarpyClaw_055.png
+C01
+3 p- HarpyClaw_056.png
+3 p- HarpyClaw_057.png
+3 p- HarpyClaw_058.png
+C06
+1 p- HarpyClaw_000.png
+C0D
+~~~
+/// - Mode 6
+C03
+C07
+1 p- HarpyClaw_000.png
+6 p- HarpyClaw_050.png
+C23
+3 p- HarpyClaw_051.png
+3 p- HarpyClaw_052.png
+C4A
+3 p- HarpyClaw_059.png
+3 p- HarpyClaw_060.png
+3 p- HarpyClaw_053.png
+3 p- HarpyClaw_061.png
+3 p- HarpyClaw_053.png
+3 p- HarpyClaw_062.png
+3 p- HarpyClaw_053.png
+3 p- HarpyClaw_063.png
+3 p- HarpyClaw_053.png
+6 p- HarpyClaw_063.png
+C23
+3 p- HarpyClaw_064.png
+C05
+1 p- HarpyClaw_055.png
+C01
+3 p- HarpyClaw_056.png
+3 p- HarpyClaw_057.png
+3 p- HarpyClaw_058.png
+C06
+1 p- HarpyClaw_000.png
+C0D
+~~~
+/// - Mode 7
+C02
+1 p- HarpyClaw_000.png
+C0E
+2 p- HarpyClaw_065.png
+2 p- HarpyClaw_066.png
+1 p- HarpyClaw_067.png
+C01
+2 p- HarpyClaw_068.png
+3 p- HarpyClaw_033.png
+1 p- HarpyClaw_000.png
+C0D
+~~~
+/// - Mode 8
+C02
+1 p- HarpyClaw_000.png
+C0E
+2 p- HarpyClaw_065.png
+2 p- HarpyClaw_066.png
+1 p- HarpyClaw_067.png
+C01
+2 p- HarpyClaw_068.png
+3 p- HarpyClaw_033.png
+1 p- HarpyClaw_000.png
+C0D
+~~~
+/// - Mode 9
+1 p- HarpyClaw_000.png
+C01
+~~~
+/// - Mode 10
+1 p- HarpyClaw_000.png
+C01
+~~~
+/// - Mode 11
+1 p- HarpyClaw_000.png
+C01
+~~~
+/// - Mode 12
+C03
+C07
+1 p- HarpyClaw_000.png
+6 p- HarpyClaw_001.png
+6 p- HarpyClaw_002.png
+6 p- HarpyClaw_003.png
+3 p- HarpyClaw_004.png
+9 p- HarpyClaw_005.png
+3 p- HarpyClaw_006.png
+C25
+6 p- HarpyClaw_007.png
+3 p- HarpyClaw_008.png
+6 p- HarpyClaw_009.png
+6 p- HarpyClaw_010.png
+6 p- HarpyClaw_011.png
+6 p- HarpyClaw_012.png
+6 p- HarpyClaw_013.png
+6 p- HarpyClaw_014.png
+C25
+3 p- HarpyClaw_015.png
+6 p- HarpyClaw_016.png
+3 p- HarpyClaw_017.png
+6 p- HarpyClaw_018.png
+C04
+2 p- HarpyClaw_019.png
+2 p- HarpyClaw_069.png
+2 p- HarpyClaw_070.png
+1 p- HarpyClaw_071.png
+C01
+3 p- HarpyClaw_072.png
+C35
+3 p- HarpyClaw_073.png
+3 p- HarpyClaw_074.png
+3 p- HarpyClaw_075.png
+3 p- HarpyClaw_076.png
+C25
+3 p- HarpyClaw_077.png
+3 p- HarpyClaw_030.png
+6 p- HarpyClaw_031.png
+3 p- HarpyClaw_032.png
+6 p- HarpyClaw_033.png
+C06
+1 p- HarpyClaw_000.png
+C0D
+~~~
+/// - End of animation

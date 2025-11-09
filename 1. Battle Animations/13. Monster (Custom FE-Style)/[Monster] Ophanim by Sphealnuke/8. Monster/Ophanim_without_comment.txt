@@ -1,0 +1,254 @@
+/// - Mode 1
+C03
+C07
+1 p- Ophanim_000.png
+6 p- Ophanim_001.png
+6 p- Ophanim_002.png
+C25
+6 p- Ophanim_003.png
+3 p- Ophanim_004.png
+3 p- Ophanim_005.png
+6 p- Ophanim_006.png
+12 p- Ophanim_007.png
+C79
+2 p- Ophanim_008.png
+2 p- Ophanim_009.png
+2 p- Ophanim_010.png
+1 p- Ophanim_011.png
+C04
+C1A
+C1F
+2 p- Ophanim_012.png
+2 p- Ophanim_011.png
+2 p- Ophanim_013.png
+2 p- Ophanim_011.png
+2 p- Ophanim_014.png
+2 p- Ophanim_011.png
+C01
+6 p- Ophanim_015.png
+3 p- Ophanim_016.png
+C06
+1 p- Ophanim_000.png
+C0D
+~~~
+/// - Mode 3
+C03
+C07
+1 p- Ophanim_000.png
+3 p- Ophanim_017.png
+3 p- Ophanim_018.png
+6 p- Ophanim_019.png
+3 p- Ophanim_017.png
+6 p- Ophanim_000.png
+3 p- Ophanim_017.png
+3 p- Ophanim_018.png
+6 p- Ophanim_019.png
+3 p- Ophanim_020.png
+3 p- Ophanim_021.png
+3 p- Ophanim_022.png
+C4F
+12 p- Ophanim_023.png
+3 p- Ophanim_024.png
+3 p- Ophanim_025.png
+3 p- Ophanim_026.png
+3 p- Ophanim_027.png
+3 p- Ophanim_028.png
+3 p- Ophanim_029.png
+3 p- Ophanim_024.png
+3 p- Ophanim_025.png
+3 p- Ophanim_026.png
+3 p- Ophanim_027.png
+3 p- Ophanim_028.png
+3 p- Ophanim_029.png
+3 p- Ophanim_030.png
+3 p- Ophanim_031.png
+C25
+3 p- Ophanim_032.png
+3 p- Ophanim_033.png
+3 p- Ophanim_034.png
+6 p- Ophanim_035.png
+12 p- Ophanim_036.png
+SF5
+2 p- Ophanim_037.png
+2 p- Ophanim_038.png
+C04
+C1A
+C1F
+2 p- Ophanim_039.png
+1 p- Ophanim_040.png
+2 p- Ophanim_041.png
+2 p- Ophanim_040.png
+2 p- Ophanim_042.png
+2 p- Ophanim_040.png
+2 p- Ophanim_043.png
+1 p- Ophanim_040.png
+C01
+3 p- Ophanim_044.png
+3 p- Ophanim_045.png
+6 p- Ophanim_046.png
+3 p- Ophanim_016.png
+C06
+1 p- Ophanim_000.png
+C0D
+~~~
+/// - Mode 5
+C03
+C07
+1 p- Ophanim_000.png
+6 p- Ophanim_001.png
+6 p- Ophanim_002.png
+C25
+6 p- Ophanim_003.png
+3 p- Ophanim_004.png
+3 p- Ophanim_005.png
+6 p- Ophanim_006.png
+12 p- Ophanim_007.png
+C79
+2 p- Ophanim_008.png
+2 p- Ophanim_009.png
+1 p- Ophanim_011.png
+2 p- Ophanim_047.png
+C05
+2 p- Ophanim_011.png
+2 p- Ophanim_048.png
+2 p- Ophanim_011.png
+2 p- Ophanim_049.png
+1 p- Ophanim_011.png
+C01
+6 p- Ophanim_015.png
+3 p- Ophanim_016.png
+C06
+1 p- Ophanim_000.png
+C0D
+~~~
+/// - Mode 6
+C03
+C07
+1 p- Ophanim_000.png
+3 p- Ophanim_017.png
+3 p- Ophanim_018.png
+6 p- Ophanim_019.png
+3 p- Ophanim_017.png
+6 p- Ophanim_000.png
+3 p- Ophanim_017.png
+3 p- Ophanim_018.png
+6 p- Ophanim_019.png
+3 p- Ophanim_020.png
+3 p- Ophanim_021.png
+3 p- Ophanim_022.png
+C4F
+12 p- Ophanim_023.png
+3 p- Ophanim_024.png
+3 p- Ophanim_025.png
+3 p- Ophanim_026.png
+3 p- Ophanim_027.png
+3 p- Ophanim_028.png
+3 p- Ophanim_029.png
+3 p- Ophanim_024.png
+3 p- Ophanim_025.png
+3 p- Ophanim_026.png
+3 p- Ophanim_027.png
+3 p- Ophanim_028.png
+3 p- Ophanim_029.png
+3 p- Ophanim_030.png
+3 p- Ophanim_031.png
+C25
+3 p- Ophanim_032.png
+3 p- Ophanim_033.png
+3 p- Ophanim_034.png
+6 p- Ophanim_035.png
+12 p- Ophanim_036.png
+SF5
+2 p- Ophanim_037.png
+2 p- Ophanim_038.png
+C05
+1 p- Ophanim_040.png
+2 p- Ophanim_050.png
+2 p- Ophanim_040.png
+2 p- Ophanim_051.png
+2 p- Ophanim_040.png
+2 p- Ophanim_052.png
+1 p- Ophanim_040.png
+C01
+3 p- Ophanim_044.png
+3 p- Ophanim_045.png
+6 p- Ophanim_046.png
+3 p- Ophanim_016.png
+C06
+1 p- Ophanim_000.png
+C0D
+~~~
+/// - Mode 7
+C02
+1 p- Ophanim_000.png
+C0E
+3 p- Ophanim_053.png
+1 p- Ophanim_054.png
+C01
+3 p- Ophanim_055.png
+3 p- Ophanim_004.png
+C25
+3 p- Ophanim_003.png
+3 p- Ophanim_002.png
+3 p- Ophanim_056.png
+C0D
+~~~
+/// - Mode 8
+C02
+1 p- Ophanim_000.png
+C0E
+3 p- Ophanim_053.png
+1 p- Ophanim_054.png
+C01
+3 p- Ophanim_055.png
+3 p- Ophanim_004.png
+C25
+3 p- Ophanim_003.png
+3 p- Ophanim_002.png
+3 p- Ophanim_056.png
+C0D
+~~~
+/// - Mode 9
+1 p- Ophanim_000.png
+C01
+~~~
+/// - Mode 10
+1 p- Ophanim_000.png
+C01
+~~~
+/// - Mode 11
+1 p- Ophanim_000.png
+C01
+~~~
+/// - Mode 12
+C03
+C07
+1 p- Ophanim_000.png
+6 p- Ophanim_001.png
+6 p- Ophanim_002.png
+C25
+6 p- Ophanim_003.png
+3 p- Ophanim_004.png
+3 p- Ophanim_005.png
+6 p- Ophanim_006.png
+12 p- Ophanim_007.png
+C79
+2 p- Ophanim_008.png
+2 p- Ophanim_009.png
+2 p- Ophanim_010.png
+1 p- Ophanim_011.png
+C04
+2 p- Ophanim_012.png
+2 p- Ophanim_011.png
+2 p- Ophanim_013.png
+2 p- Ophanim_011.png
+2 p- Ophanim_014.png
+2 p- Ophanim_011.png
+C01
+6 p- Ophanim_015.png
+3 p- Ophanim_016.png
+C06
+1 p- Ophanim_000.png
+C0D
+~~~
+/// - End of animation

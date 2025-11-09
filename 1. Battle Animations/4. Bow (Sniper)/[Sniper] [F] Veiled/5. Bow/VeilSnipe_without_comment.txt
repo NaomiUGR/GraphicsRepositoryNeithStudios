@@ -1,0 +1,182 @@
+/// - Mode 1
+C03
+C07
+1 p- VeilSnipe_000.png
+2 p- VeilSnipe_001.png
+2 p- VeilSnipe_002.png
+2 p- VeilSnipe_003.png
+2 p- VeilSnipe_004.png
+2 p- VeilSnipe_005.png
+2 p- VeilSnipe_006.png
+2 p- VeilSnipe_007.png
+2 p- VeilSnipe_008.png
+2 p- VeilSnipe_009.png
+2 p- VeilSnipe_010.png
+C19
+2 p- VeilSnipe_011.png
+2 p- VeilSnipe_012.png
+2 p- VeilSnipe_013.png
+3 p- VeilSnipe_014.png
+C05
+1 p- VeilSnipe_015.png
+C01
+2 p- VeilSnipe_015.png
+C06
+4 p- VeilSnipe_016.png
+C0D
+~~~
+/// - Mode 3
+C03
+C07
+1 p- VeilSnipe_000.png
+2 p- VeilSnipe_001.png
+2 p- VeilSnipe_002.png
+2 p- VeilSnipe_003.png
+2 p- VeilSnipe_004.png
+2 p- VeilSnipe_005.png
+2 p- VeilSnipe_006.png
+2 p- VeilSnipe_007.png
+2 p- VeilSnipe_008.png
+2 p- VeilSnipe_009.png
+2 p- VeilSnipe_010.png
+C19
+2 p- VeilSnipe_011.png
+2 p- VeilSnipe_012.png
+2 p- VeilSnipe_013.png
+3 p- VeilSnipe_014.png
+C05
+1 p- VeilSnipe_015.png
+C01
+2 p- VeilSnipe_015.png
+C06
+4 p- VeilSnipe_016.png
+C0D
+~~~
+/// - Mode 5
+C03
+C07
+1 p- VeilSnipe_000.png
+2 p- VeilSnipe_001.png
+2 p- VeilSnipe_002.png
+2 p- VeilSnipe_003.png
+2 p- VeilSnipe_004.png
+2 p- VeilSnipe_005.png
+2 p- VeilSnipe_006.png
+2 p- VeilSnipe_007.png
+2 p- VeilSnipe_008.png
+2 p- VeilSnipe_009.png
+2 p- VeilSnipe_010.png
+C19
+3 p- VeilSnipe_011.png
+7 p- VeilSnipe_012.png
+10 p- VeilSnipe_013.png
+3 p- VeilSnipe_014.png
+C05
+1 p- VeilSnipe_015.png
+C01
+2 p- VeilSnipe_015.png
+C06
+4 p- VeilSnipe_016.png
+C0D
+~~~
+/// - Mode 6
+C03
+C07
+1 p- VeilSnipe_000.png
+2 p- VeilSnipe_001.png
+2 p- VeilSnipe_002.png
+2 p- VeilSnipe_003.png
+C23
+2 p- VeilSnipe_004.png
+2 p- VeilSnipe_017.png
+2 p- VeilSnipe_018.png
+C23
+2 p- VeilSnipe_019.png
+2 p- VeilSnipe_020.png
+2 p- VeilSnipe_018.png
+C23
+2 p- VeilSnipe_019.png
+2 p- VeilSnipe_020.png
+2 p- VeilSnipe_021.png
+C23
+2 p- VeilSnipe_022.png
+2 p- VeilSnipe_023.png
+2 p- VeilSnipe_021.png
+2 p- VeilSnipe_022.png
+3 p- VeilSnipe_007.png
+3 p- VeilSnipe_008.png
+4 p- VeilSnipe_009.png
+4 p- VeilSnipe_010.png
+C19
+5 p- VeilSnipe_011.png
+7 p- VeilSnipe_012.png
+15 p- VeilSnipe_013.png
+3 p- VeilSnipe_014.png
+C05
+1 p- VeilSnipe_015.png
+C01
+2 p- VeilSnipe_015.png
+C06
+4 p- VeilSnipe_016.png
+C0D
+~~~
+/// - Mode 7
+C02
+1 p- VeilSnipe_000.png
+C0E
+3 p- VeilSnipe_024.png
+1 p- VeilSnipe_025.png
+C01
+3 p- VeilSnipe_024.png
+C0D
+~~~
+/// - Mode 8
+C02
+1 p- VeilSnipe_000.png
+C0E
+3 p- VeilSnipe_024.png
+1 p- VeilSnipe_025.png
+C01
+3 p- VeilSnipe_024.png
+C0D
+~~~
+/// - Mode 9
+1 p- VeilSnipe_000.png
+C01
+~~~
+/// - Mode 10
+1 p- VeilSnipe_000.png
+C01
+~~~
+/// - Mode 11
+1 p- VeilSnipe_000.png
+C01
+~~~
+/// - Mode 12
+C03
+C07
+1 p- VeilSnipe_000.png
+2 p- VeilSnipe_001.png
+2 p- VeilSnipe_002.png
+2 p- VeilSnipe_003.png
+2 p- VeilSnipe_004.png
+2 p- VeilSnipe_005.png
+2 p- VeilSnipe_006.png
+2 p- VeilSnipe_007.png
+2 p- VeilSnipe_008.png
+2 p- VeilSnipe_009.png
+2 p- VeilSnipe_010.png
+C19
+3 p- VeilSnipe_011.png
+7 p- VeilSnipe_012.png
+10 p- VeilSnipe_013.png
+3 p- VeilSnipe_014.png
+C05
+1 p- VeilSnipe_015.png
+C01
+2 p- VeilSnipe_015.png
+C06
+4 p- VeilSnipe_016.png
+C0D
+~~~
+/// - End of animation

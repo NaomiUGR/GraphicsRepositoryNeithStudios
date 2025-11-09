@@ -1,0 +1,5 @@
+Fem Rouge repalleting, transformation frames (000-004) & Scipt Modifications by DATon Demand.
+
+Fem Rouge base sprite & Unarmed animations Made by {Temp, Black Mage, Wan}.
+
+Gwyllgi Frames & original frame scripting by ZoramineFae.

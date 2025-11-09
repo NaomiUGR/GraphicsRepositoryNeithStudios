@@ -1,0 +1,237 @@
+/// - Mode 1
+C03
+C07
+1 p- Wilb_rp1_000.png
+S02F0
+C14
+2 p- Wilb_rp1_001.png
+2 p- Wilb_rp1_002.png
+2 p- Wilb_rp1_003.png
+2 p- Wilb_rp1_004.png
+C14
+2 p- Wilb_rp1_005.png
+2 p- Wilb_rp1_006.png
+2 p- Wilb_rp1_007.png
+C14
+2 p- Wilb_rp1_008.png
+2 p- Wilb_rp1_007.png
+2 p- Wilb_rp1_006.png
+2 p- Wilb_rp1_005.png
+C14
+2 p- Wilb_rp1_004.png
+2 p- Wilb_rp1_003.png
+2 p- Wilb_rp1_002.png
+2 p- Wilb_rp1_001.png
+C14
+2 p- Wilb_rp1_000.png
+2 p- Wilb_rp1_009.png
+2 p- Wilb_rp1_010.png
+1 p- Wilb_rp1_011.png
+1 p- Wilb_rp1_012.png
+1 p- Wilb_rp1_013.png
+1 p- Wilb_rp1_014.png
+C05
+1 p- Wilb_rp1_015.png
+C14
+1 p- Wilb_rp1_016.png
+1 p- Wilb_rp1_017.png
+1 p- Wilb_rp1_018.png
+C01
+1 p- Wilb_rp1_010.png
+C06
+C0D
+~~~
+/// - Mode 3
+C03
+C07
+1 p- Wilb_rp1_000.png
+S02F0
+C14
+2 p- Wilb_rp1_001.png
+2 p- Wilb_rp1_002.png
+2 p- Wilb_rp1_003.png
+2 p- Wilb_rp1_004.png
+C14
+2 p- Wilb_rp1_005.png
+2 p- Wilb_rp1_006.png
+2 p- Wilb_rp1_007.png
+C14
+2 p- Wilb_rp1_008.png
+2 p- Wilb_rp1_007.png
+2 p- Wilb_rp1_006.png
+2 p- Wilb_rp1_005.png
+C14
+2 p- Wilb_rp1_004.png
+2 p- Wilb_rp1_003.png
+2 p- Wilb_rp1_002.png
+2 p- Wilb_rp1_001.png
+C14
+2 p- Wilb_rp1_000.png
+2 p- Wilb_rp1_009.png
+2 p- Wilb_rp1_010.png
+1 p- Wilb_rp1_011.png
+1 p- Wilb_rp1_012.png
+1 p- Wilb_rp1_013.png
+1 p- Wilb_rp1_014.png
+C05
+1 p- Wilb_rp1_015.png
+C14
+1 p- Wilb_rp1_016.png
+1 p- Wilb_rp1_017.png
+1 p- Wilb_rp1_018.png
+C01
+1 p- Wilb_rp1_010.png
+C06
+C0D
+~~~
+/// - Mode 5
+C03
+C07
+1 p- Wilb_rp1_000.png
+S02F0
+C14
+2 p- Wilb_rp1_001.png
+2 p- Wilb_rp1_002.png
+2 p- Wilb_rp1_003.png
+2 p- Wilb_rp1_004.png
+C14
+2 p- Wilb_rp1_005.png
+2 p- Wilb_rp1_006.png
+2 p- Wilb_rp1_007.png
+C14
+2 p- Wilb_rp1_008.png
+2 p- Wilb_rp1_007.png
+2 p- Wilb_rp1_006.png
+2 p- Wilb_rp1_005.png
+C14
+2 p- Wilb_rp1_004.png
+2 p- Wilb_rp1_003.png
+2 p- Wilb_rp1_002.png
+2 p- Wilb_rp1_001.png
+C14
+2 p- Wilb_rp1_000.png
+2 p- Wilb_rp1_009.png
+2 p- Wilb_rp1_010.png
+1 p- Wilb_rp1_011.png
+1 p- Wilb_rp1_012.png
+1 p- Wilb_rp1_013.png
+1 p- Wilb_rp1_014.png
+C05
+1 p- Wilb_rp1_015.png
+C14
+1 p- Wilb_rp1_016.png
+1 p- Wilb_rp1_017.png
+1 p- Wilb_rp1_018.png
+C01
+1 p- Wilb_rp1_010.png
+C06
+C0D
+~~~
+/// - Mode 6
+C03
+C07
+1 p- Wilb_rp1_000.png
+S02F0
+C14
+2 p- Wilb_rp1_001.png
+2 p- Wilb_rp1_002.png
+2 p- Wilb_rp1_003.png
+2 p- Wilb_rp1_004.png
+C14
+2 p- Wilb_rp1_005.png
+2 p- Wilb_rp1_006.png
+2 p- Wilb_rp1_007.png
+C14
+2 p- Wilb_rp1_008.png
+2 p- Wilb_rp1_007.png
+2 p- Wilb_rp1_006.png
+2 p- Wilb_rp1_005.png
+C14
+2 p- Wilb_rp1_004.png
+2 p- Wilb_rp1_003.png
+2 p- Wilb_rp1_002.png
+2 p- Wilb_rp1_001.png
+C14
+2 p- Wilb_rp1_000.png
+2 p- Wilb_rp1_009.png
+2 p- Wilb_rp1_010.png
+1 p- Wilb_rp1_011.png
+1 p- Wilb_rp1_012.png
+1 p- Wilb_rp1_013.png
+1 p- Wilb_rp1_014.png
+C05
+1 p- Wilb_rp1_015.png
+C14
+1 p- Wilb_rp1_016.png
+1 p- Wilb_rp1_017.png
+1 p- Wilb_rp1_018.png
+C01
+1 p- Wilb_rp1_010.png
+C06
+C0D
+~~~
+/// - Mode 7
+C02
+1 p- Wilb_rp1_000.png
+3 p- Wilb_rp1_003.png
+1 p- Wilb_rp1_006.png
+C01
+3 p- Wilb_rp1_003.png
+C0D
+~~~
+/// - Mode 8
+C02
+1 p- Wilb_rp1_000.png
+3 p- Wilb_rp1_003.png
+1 p- Wilb_rp1_006.png
+C01
+3 p- Wilb_rp1_003.png
+C0D
+~~~
+/// - Mode 9
+1 p- Wilb_rp1_000.png
+C01
+~~~
+/// - Mode 10
+1 p- Wilb_rp1_000.png
+C01
+~~~
+/// - Mode 11
+1 p- Wilb_rp1_000.png
+C01
+~~~
+/// - Mode 12
+C03
+C07
+1 p- Wilb_rp1_019.png
+S02F0
+C14
+2 p- Wilb_rp1_008.png
+2 p- Wilb_rp1_007.png
+2 p- Wilb_rp1_006.png
+2 p- Wilb_rp1_005.png
+C14
+2 p- Wilb_rp1_004.png
+2 p- Wilb_rp1_003.png
+2 p- Wilb_rp1_002.png
+2 p- Wilb_rp1_001.png
+C14
+2 p- Wilb_rp1_000.png
+2 p- Wilb_rp1_009.png
+2 p- Wilb_rp1_010.png
+1 p- Wilb_rp1_011.png
+1 p- Wilb_rp1_012.png
+1 p- Wilb_rp1_013.png
+1 p- Wilb_rp1_014.png
+C05
+1 p- Wilb_rp1_015.png
+C14
+1 p- Wilb_rp1_016.png
+1 p- Wilb_rp1_017.png
+1 p- Wilb_rp1_018.png
+C01
+1 p- Wilb_rp1_010.png
+C06
+C0D
+~~~
+/// - End of animation

@@ -1,0 +1,243 @@
+#######################################################
+#EE Wilb_mg1 Fleet Bow
+#
+#When importing to FEditorAdv delete # and after each line.
+#######################################################
+/// - Mode 1               #Melee Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- Wilb_mg1_000.png
+3 p- Wilb_mg1_001.png
+3 p- Wilb_mg1_002.png
+3 p- Wilb_mg1_003.png
+3 p- Wilb_mg1_004.png
+C14                               #Heavy vibration of screen
+S02F1                               #Sound 753 SE:Dragons screaming
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+C05                               #Call spell associated with equipped weapon
+L                                 #LOOPSTART {
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+C01                               #LOOPEND }  NOP
+3 p- Wilb_mg1_005.png
+4 p- Wilb_mg1_006.png
+5 p- Wilb_mg1_005.png
+6 p- Wilb_mg1_006.png
+1 p- Wilb_mg1_005.png
+3 p- Wilb_mg1_007.png
+6 p- Wilb_mg1_000.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 3               #Melee Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- Wilb_mg1_000.png
+3 p- Wilb_mg1_001.png
+3 p- Wilb_mg1_002.png
+3 p- Wilb_mg1_003.png
+3 p- Wilb_mg1_004.png
+C14                               #Heavy vibration of screen
+S02F1                               #Sound 753 SE:Dragons screaming
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+C05                               #Call spell associated with equipped weapon
+L                                 #LOOPSTART {
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+C01                               #LOOPEND }  NOP
+3 p- Wilb_mg1_005.png
+4 p- Wilb_mg1_006.png
+5 p- Wilb_mg1_005.png
+6 p- Wilb_mg1_006.png
+1 p- Wilb_mg1_005.png
+3 p- Wilb_mg1_007.png
+6 p- Wilb_mg1_000.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 5               #Ranged Animation 
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- Wilb_mg1_000.png
+3 p- Wilb_mg1_001.png
+3 p- Wilb_mg1_002.png
+3 p- Wilb_mg1_003.png
+3 p- Wilb_mg1_004.png
+C14                               #Heavy vibration of screen
+S02F1                               #Sound 753 SE:Dragons screaming
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+C05                               #Call spell associated with equipped weapon
+L                                 #LOOPSTART {
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+C01                               #LOOPEND }  NOP
+3 p- Wilb_mg1_005.png
+4 p- Wilb_mg1_006.png
+5 p- Wilb_mg1_005.png
+6 p- Wilb_mg1_006.png
+1 p- Wilb_mg1_005.png
+3 p- Wilb_mg1_007.png
+6 p- Wilb_mg1_000.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 6               #Ranged Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- Wilb_mg1_000.png
+3 p- Wilb_mg1_001.png
+3 p- Wilb_mg1_002.png
+3 p- Wilb_mg1_003.png
+3 p- Wilb_mg1_004.png
+C14                               #Heavy vibration of screen
+S02F1                               #Sound 753 SE:Dragons screaming
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+C05                               #Call spell associated with equipped weapon
+L                                 #LOOPSTART {
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+C01                               #LOOPEND }  NOP
+3 p- Wilb_mg1_005.png
+4 p- Wilb_mg1_006.png
+5 p- Wilb_mg1_005.png
+6 p- Wilb_mg1_006.png
+1 p- Wilb_mg1_005.png
+3 p- Wilb_mg1_007.png
+6 p- Wilb_mg1_000.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 7               #Dodge Melee Attack
+C02                               #Start of dodge
+1 p- Wilb_mg1_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- Wilb_mg1_008.png
+1 p- Wilb_mg1_009.png
+C01                               #NOP
+3 p- Wilb_mg1_008.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 8               #Dodge Ranged Attack
+C02                               #Start of dodge
+1 p- Wilb_mg1_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- Wilb_mg1_008.png
+1 p- Wilb_mg1_009.png
+C01                               #NOP
+3 p- Wilb_mg1_008.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 9               #Equiped with Melee Weapon
+1 p- Wilb_mg1_000.png
+C01                               #NOP
+~~~
+/// - Mode 10               #Standing motions
+1 p- Wilb_mg1_000.png
+C01                               #NOP
+~~~
+/// - Mode 11               #Equiped with Ranged weapon
+1 p- Wilb_mg1_000.png
+C01                               #NOP
+~~~
+/// - Mode 12               #Attack Missed Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- Wilb_mg1_000.png
+3 p- Wilb_mg1_001.png
+3 p- Wilb_mg1_002.png
+3 p- Wilb_mg1_003.png
+3 p- Wilb_mg1_004.png
+C14                               #Heavy vibration of screen
+S02F1                               #Sound 753 SE:Dragons screaming
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+C05                               #Call spell associated with equipped weapon
+L                                 #LOOPSTART {
+2 p- Wilb_mg1_005.png
+2 p- Wilb_mg1_006.png
+C01                               #LOOPEND }  NOP
+3 p- Wilb_mg1_005.png
+4 p- Wilb_mg1_006.png
+5 p- Wilb_mg1_005.png
+6 p- Wilb_mg1_006.png
+1 p- Wilb_mg1_005.png
+3 p- Wilb_mg1_007.png
+6 p- Wilb_mg1_000.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - End of animation

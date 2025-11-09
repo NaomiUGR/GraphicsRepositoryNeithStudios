@@ -1,0 +1,259 @@
+#######################################################
+#CB Ophanim Sniper Ballista
+#
+#When importing to FEditorAdv delete # and after each line.
+#######################################################
+/// - Mode 1               #Melee Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- Ophanim_000.png
+6 p- Ophanim_001.png
+6 p- Ophanim_002.png
+C25                               #Play wing flap SFE
+6 p- Ophanim_003.png
+3 p- Ophanim_004.png
+3 p- Ophanim_005.png
+6 p- Ophanim_006.png
+12 p- Ophanim_007.png
+C79                               #picorin SFE
+2 p- Ophanim_008.png
+2 p- Ophanim_009.png
+2 p- Ophanim_010.png
+1 p- Ophanim_011.png
+C04                               #Prepare HP depletion routine; needed to animate return to standing frame after hit
+C1A                               #Normal hit
+C1F                               #Play hit SFE (sounds like Eliwood with sword's hit)
+2 p- Ophanim_012.png
+2 p- Ophanim_011.png
+2 p- Ophanim_013.png
+2 p- Ophanim_011.png
+2 p- Ophanim_014.png
+2 p- Ophanim_011.png
+C01                               #NOP
+6 p- Ophanim_015.png
+3 p- Ophanim_016.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- Ophanim_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 3               #Melee Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- Ophanim_000.png
+3 p- Ophanim_017.png
+3 p- Ophanim_018.png
+6 p- Ophanim_019.png
+3 p- Ophanim_017.png
+6 p- Ophanim_000.png
+3 p- Ophanim_017.png
+3 p- Ophanim_018.png
+6 p- Ophanim_019.png
+3 p- Ophanim_020.png
+3 p- Ophanim_021.png
+3 p- Ophanim_022.png
+C4F                               #Play druid critical charging SFE
+12 p- Ophanim_023.png
+3 p- Ophanim_024.png
+3 p- Ophanim_025.png
+3 p- Ophanim_026.png
+3 p- Ophanim_027.png
+3 p- Ophanim_028.png
+3 p- Ophanim_029.png
+3 p- Ophanim_024.png
+3 p- Ophanim_025.png
+3 p- Ophanim_026.png
+3 p- Ophanim_027.png
+3 p- Ophanim_028.png
+3 p- Ophanim_029.png
+3 p- Ophanim_030.png
+3 p- Ophanim_031.png
+C25                               #Play wing flap SFE
+3 p- Ophanim_032.png
+3 p- Ophanim_033.png
+3 p- Ophanim_034.png
+6 p- Ophanim_035.png
+12 p- Ophanim_036.png
+SF5                               #Sound 245 SE:Bolting strike
+2 p- Ophanim_037.png
+2 p- Ophanim_038.png
+C04                               #Prepare HP depletion routine; needed to animate return to standing frame after hit
+C1A                               #Normal hit
+C1F                               #Play hit SFE (sounds like Eliwood with sword's hit)
+2 p- Ophanim_039.png
+1 p- Ophanim_040.png
+2 p- Ophanim_041.png
+2 p- Ophanim_040.png
+2 p- Ophanim_042.png
+2 p- Ophanim_040.png
+2 p- Ophanim_043.png
+1 p- Ophanim_040.png
+C01                               #NOP
+3 p- Ophanim_044.png
+3 p- Ophanim_045.png
+6 p- Ophanim_046.png
+3 p- Ophanim_016.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- Ophanim_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 5               #Ranged Animation 
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- Ophanim_000.png
+6 p- Ophanim_001.png
+6 p- Ophanim_002.png
+C25                               #Play wing flap SFE
+6 p- Ophanim_003.png
+3 p- Ophanim_004.png
+3 p- Ophanim_005.png
+6 p- Ophanim_006.png
+12 p- Ophanim_007.png
+C79                               #picorin SFE
+2 p- Ophanim_008.png
+2 p- Ophanim_009.png
+1 p- Ophanim_011.png
+2 p- Ophanim_047.png
+C05                               #Call spell associated with equipped weapon
+2 p- Ophanim_011.png
+2 p- Ophanim_048.png
+2 p- Ophanim_011.png
+2 p- Ophanim_049.png
+1 p- Ophanim_011.png
+C01                               #NOP
+6 p- Ophanim_015.png
+3 p- Ophanim_016.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- Ophanim_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 6               #Ranged Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- Ophanim_000.png
+3 p- Ophanim_017.png
+3 p- Ophanim_018.png
+6 p- Ophanim_019.png
+3 p- Ophanim_017.png
+6 p- Ophanim_000.png
+3 p- Ophanim_017.png
+3 p- Ophanim_018.png
+6 p- Ophanim_019.png
+3 p- Ophanim_020.png
+3 p- Ophanim_021.png
+3 p- Ophanim_022.png
+C4F                               #Play druid critical charging SFE
+12 p- Ophanim_023.png
+3 p- Ophanim_024.png
+3 p- Ophanim_025.png
+3 p- Ophanim_026.png
+3 p- Ophanim_027.png
+3 p- Ophanim_028.png
+3 p- Ophanim_029.png
+3 p- Ophanim_024.png
+3 p- Ophanim_025.png
+3 p- Ophanim_026.png
+3 p- Ophanim_027.png
+3 p- Ophanim_028.png
+3 p- Ophanim_029.png
+3 p- Ophanim_030.png
+3 p- Ophanim_031.png
+C25                               #Play wing flap SFE
+3 p- Ophanim_032.png
+3 p- Ophanim_033.png
+3 p- Ophanim_034.png
+6 p- Ophanim_035.png
+12 p- Ophanim_036.png
+SF5                               #Sound 245 SE:Bolting strike
+2 p- Ophanim_037.png
+2 p- Ophanim_038.png
+C05                               #Call spell associated with equipped weapon
+1 p- Ophanim_040.png
+2 p- Ophanim_050.png
+2 p- Ophanim_040.png
+2 p- Ophanim_051.png
+2 p- Ophanim_040.png
+2 p- Ophanim_052.png
+1 p- Ophanim_040.png
+C01                               #NOP
+3 p- Ophanim_044.png
+3 p- Ophanim_045.png
+6 p- Ophanim_046.png
+3 p- Ophanim_016.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- Ophanim_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 7               #Dodge Melee Attack
+C02                               #Start of dodge
+1 p- Ophanim_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- Ophanim_053.png
+1 p- Ophanim_054.png
+C01                               #NOP
+3 p- Ophanim_055.png
+3 p- Ophanim_004.png
+C25                               #Play wing flap SFE
+3 p- Ophanim_003.png
+3 p- Ophanim_002.png
+3 p- Ophanim_056.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 8               #Dodge Ranged Attack
+C02                               #Start of dodge
+1 p- Ophanim_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- Ophanim_053.png
+1 p- Ophanim_054.png
+C01                               #NOP
+3 p- Ophanim_055.png
+3 p- Ophanim_004.png
+C25                               #Play wing flap SFE
+3 p- Ophanim_003.png
+3 p- Ophanim_002.png
+3 p- Ophanim_056.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 9               #Equiped with Melee Weapon
+1 p- Ophanim_000.png
+C01                               #NOP
+~~~
+/// - Mode 10               #Standing motions
+1 p- Ophanim_000.png
+C01                               #NOP
+~~~
+/// - Mode 11               #Equiped with Ranged weapon
+1 p- Ophanim_000.png
+C01                               #NOP
+~~~
+/// - Mode 12               #Attack Missed Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- Ophanim_000.png
+6 p- Ophanim_001.png
+6 p- Ophanim_002.png
+C25                               #Play wing flap SFE
+6 p- Ophanim_003.png
+3 p- Ophanim_004.png
+3 p- Ophanim_005.png
+6 p- Ophanim_006.png
+12 p- Ophanim_007.png
+C79                               #picorin SFE
+2 p- Ophanim_008.png
+2 p- Ophanim_009.png
+2 p- Ophanim_010.png
+1 p- Ophanim_011.png
+C04                               #Prepare HP depletion routine; needed to animate return to standing frame after hit
+2 p- Ophanim_012.png
+2 p- Ophanim_011.png
+2 p- Ophanim_013.png
+2 p- Ophanim_011.png
+2 p- Ophanim_014.png
+2 p- Ophanim_011.png
+C01                               #NOP
+6 p- Ophanim_015.png
+3 p- Ophanim_016.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- Ophanim_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - End of animation

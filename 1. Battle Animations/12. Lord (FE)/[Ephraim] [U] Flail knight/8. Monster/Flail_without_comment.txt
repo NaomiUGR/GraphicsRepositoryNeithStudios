@@ -1,0 +1,245 @@
+/// - Mode 1
+C03
+C07
+C41
+2 p- Flail_000.png
+2 p- Flail_001.png
+2 p- Flail_002.png
+2 p- Flail_003.png
+2 p- Flail_004.png
+2 p- Flail_005.png
+2 p- Flail_006.png
+C41
+2 p- Flail_007.png
+2 p- Flail_008.png
+2 p- Flail_009.png
+6 p- Flail_010.png
+3 p- Flail_011.png
+C04
+C1A
+C1F
+25 p- Flail_012.png
+C01
+3 p- Flail_013.png
+3 p- Flail_014.png
+3 p- Flail_015.png
+3 p- Flail_016.png
+C2B
+C15
+25 p- Flail_017.png
+C22
+3 p- Flail_018.png
+4 p- Flail_019.png
+4 p- Flail_020.png
+4 p- Flail_021.png
+3 p- Flail_022.png
+3 p- Flail_000.png
+C01
+C06
+3 p- Flail_000.png
+C0D
+~~~
+/// - Mode 3
+C03
+C07
+2 p- Flail_000.png
+3 p- Flail_023.png
+3 p- Flail_024.png
+C15
+C2B
+3 p- Flail_025.png
+3 p- Flail_026.png
+25 p- Flail_027.png
+2 p- Flail_028.png
+C41
+2 p- Flail_002.png
+2 p- Flail_003.png
+2 p- Flail_004.png
+2 p- Flail_005.png
+2 p- Flail_006.png
+C41
+2 p- Flail_007.png
+2 p- Flail_008.png
+2 p- Flail_009.png
+6 p- Flail_010.png
+3 p- Flail_011.png
+C1F
+C04
+C08
+25 p- Flail_012.png
+C01
+3 p- Flail_013.png
+3 p- Flail_014.png
+3 p- Flail_015.png
+3 p- Flail_016.png
+C2B
+C15
+25 p- Flail_017.png
+C22
+3 p- Flail_018.png
+4 p- Flail_019.png
+4 p- Flail_020.png
+4 p- Flail_021.png
+3 p- Flail_022.png
+3 p- Flail_000.png
+C01
+C06
+3 p- Flail_000.png
+C0D
+~~~
+/// - Mode 5
+C03
+C07
+C41
+2 p- Flail_000.png
+2 p- Flail_001.png
+2 p- Flail_002.png
+2 p- Flail_003.png
+2 p- Flail_004.png
+2 p- Flail_005.png
+2 p- Flail_006.png
+C41
+2 p- Flail_007.png
+2 p- Flail_008.png
+2 p- Flail_009.png
+6 p- Flail_010.png
+3 p- Flail_011.png
+C05
+25 p- Flail_029.png
+C01
+5 p- Flail_030.png
+C2B
+C15
+24 p- Flail_031.png
+C22
+3 p- Flail_032.png
+4 p- Flail_033.png
+4 p- Flail_020.png
+4 p- Flail_021.png
+3 p- Flail_022.png
+3 p- Flail_000.png
+C01
+C06
+3 p- Flail_000.png
+C0D
+~~~
+/// - Mode 6
+C03
+C07
+2 p- Flail_000.png
+3 p- Flail_023.png
+3 p- Flail_024.png
+C15
+C2B
+3 p- Flail_025.png
+3 p- Flail_026.png
+25 p- Flail_027.png
+2 p- Flail_028.png
+C41
+2 p- Flail_002.png
+2 p- Flail_003.png
+2 p- Flail_004.png
+2 p- Flail_005.png
+2 p- Flail_006.png
+C41
+2 p- Flail_007.png
+2 p- Flail_008.png
+2 p- Flail_009.png
+6 p- Flail_010.png
+3 p- Flail_011.png
+C05
+25 p- Flail_029.png
+C01
+5 p- Flail_030.png
+C2B
+C15
+24 p- Flail_031.png
+C22
+3 p- Flail_032.png
+4 p- Flail_033.png
+4 p- Flail_020.png
+4 p- Flail_021.png
+3 p- Flail_022.png
+3 p- Flail_000.png
+C01
+C06
+3 p- Flail_000.png
+C0D
+~~~
+/// - Mode 7
+C02
+4 p- Flail_000.png
+C0E
+2 p- Flail_034.png
+2 p- Flail_035.png
+2 p- Flail_036.png
+C01
+2 p- Flail_035.png
+2 p- Flail_034.png
+4 p- Flail_000.png
+C0D
+~~~
+/// - Mode 8
+C02
+4 p- Flail_000.png
+C0E
+2 p- Flail_034.png
+2 p- Flail_035.png
+2 p- Flail_036.png
+C01
+2 p- Flail_035.png
+2 p- Flail_034.png
+4 p- Flail_000.png
+C0D
+~~~
+/// - Mode 9
+16 p- Flail_000.png
+C01
+~~~
+/// - Mode 10
+16 p- Flail_000.png
+C01
+~~~
+/// - Mode 11
+16 p- Flail_000.png
+C01
+~~~
+/// - Mode 12
+C03
+C07
+C41
+2 p- Flail_000.png
+2 p- Flail_001.png
+2 p- Flail_002.png
+2 p- Flail_003.png
+2 p- Flail_004.png
+2 p- Flail_005.png
+2 p- Flail_006.png
+C41
+2 p- Flail_007.png
+2 p- Flail_008.png
+2 p- Flail_009.png
+6 p- Flail_010.png
+3 p- Flail_011.png
+C04
+12 p- Flail_012.png
+3 p- Flail_013.png
+3 p- Flail_014.png
+3 p- Flail_015.png
+3 p- Flail_016.png
+C2B
+C15
+25 p- Flail_017.png
+C22
+3 p- Flail_018.png
+4 p- Flail_019.png
+4 p- Flail_020.png
+4 p- Flail_021.png
+3 p- Flail_022.png
+3 p- Flail_000.png
+C01
+C06
+3 p- Flail_000.png
+C0D
+~~~
+/// - End of animation

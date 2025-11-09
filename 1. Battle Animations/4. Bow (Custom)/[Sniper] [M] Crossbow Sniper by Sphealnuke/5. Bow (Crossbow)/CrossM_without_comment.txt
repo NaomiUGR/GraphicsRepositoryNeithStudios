@@ -1,0 +1,264 @@
+/// - Mode 1
+C03
+C07
+1 p- CrossM_000.png
+6 p- CrossM_001.png
+3 p- CrossM_002.png
+3 p- CrossM_003.png
+6 p- CrossM_004.png
+C37
+12 p- CrossM_005.png
+2 p- CrossM_006.png
+C05
+3 p- CrossM_007.png
+1 p- CrossM_008.png
+C01
+6 p- CrossM_009.png
+3 p- CrossM_010.png
+6 p- CrossM_011.png
+3 p- CrossM_012.png
+3 p- CrossM_013.png
+2 p- CrossM_012.png
+2 p- CrossM_013.png
+2 p- CrossM_012.png
+2 p- CrossM_013.png
+C23
+3 p- CrossM_014.png
+3 p- CrossM_015.png
+3 p- CrossM_016.png
+3 p- CrossM_017.png
+C37
+3 p- CrossM_018.png
+4 p- CrossM_019.png
+3 p- CrossM_020.png
+3 p- CrossM_002.png
+3 p- CrossM_021.png
+C06
+1 p- CrossM_000.png
+C0D
+~~~
+/// - Mode 3
+C03
+C07
+1 p- CrossM_000.png
+6 p- CrossM_022.png
+6 p- CrossM_023.png
+C22
+4 p- CrossM_024.png
+3 p- CrossM_025.png
+2 p- CrossM_026.png
+3 p- CrossM_027.png
+C22
+4 p- CrossM_024.png
+3 p- CrossM_025.png
+2 p- CrossM_026.png
+3 p- CrossM_027.png
+C22
+4 p- CrossM_024.png
+3 p- CrossM_025.png
+2 p- CrossM_026.png
+3 p- CrossM_027.png
+C22
+2 p- CrossM_028.png
+2 p- CrossM_003.png
+3 p- CrossM_004.png
+C37
+12 p- CrossM_005.png
+2 p- CrossM_006.png
+C05
+3 p- CrossM_007.png
+1 p- CrossM_008.png
+C01
+6 p- CrossM_009.png
+3 p- CrossM_010.png
+6 p- CrossM_011.png
+3 p- CrossM_012.png
+3 p- CrossM_013.png
+2 p- CrossM_012.png
+2 p- CrossM_013.png
+2 p- CrossM_012.png
+2 p- CrossM_013.png
+C23
+3 p- CrossM_014.png
+3 p- CrossM_015.png
+3 p- CrossM_016.png
+3 p- CrossM_017.png
+C37
+3 p- CrossM_018.png
+4 p- CrossM_019.png
+3 p- CrossM_020.png
+3 p- CrossM_029.png
+3 p- CrossM_021.png
+C06
+1 p- CrossM_000.png
+C0D
+~~~
+/// - Mode 5
+C03
+C07
+1 p- CrossM_000.png
+6 p- CrossM_001.png
+3 p- CrossM_002.png
+3 p- CrossM_003.png
+6 p- CrossM_004.png
+C37
+12 p- CrossM_005.png
+2 p- CrossM_006.png
+C05
+3 p- CrossM_007.png
+1 p- CrossM_008.png
+C01
+6 p- CrossM_009.png
+3 p- CrossM_010.png
+6 p- CrossM_011.png
+3 p- CrossM_012.png
+3 p- CrossM_013.png
+2 p- CrossM_012.png
+2 p- CrossM_013.png
+2 p- CrossM_012.png
+2 p- CrossM_013.png
+C23
+3 p- CrossM_014.png
+3 p- CrossM_015.png
+3 p- CrossM_016.png
+3 p- CrossM_017.png
+C37
+3 p- CrossM_018.png
+4 p- CrossM_019.png
+3 p- CrossM_020.png
+3 p- CrossM_002.png
+3 p- CrossM_021.png
+C06
+1 p- CrossM_000.png
+C0D
+~~~
+/// - Mode 6
+C03
+C07
+1 p- CrossM_000.png
+6 p- CrossM_022.png
+6 p- CrossM_023.png
+C22
+4 p- CrossM_024.png
+3 p- CrossM_025.png
+2 p- CrossM_026.png
+3 p- CrossM_027.png
+C22
+4 p- CrossM_024.png
+3 p- CrossM_025.png
+2 p- CrossM_026.png
+3 p- CrossM_027.png
+C22
+4 p- CrossM_024.png
+3 p- CrossM_025.png
+2 p- CrossM_026.png
+3 p- CrossM_027.png
+C22
+2 p- CrossM_028.png
+2 p- CrossM_003.png
+3 p- CrossM_004.png
+C37
+12 p- CrossM_005.png
+2 p- CrossM_006.png
+C05
+3 p- CrossM_007.png
+1 p- CrossM_008.png
+C01
+6 p- CrossM_009.png
+3 p- CrossM_010.png
+6 p- CrossM_011.png
+3 p- CrossM_012.png
+3 p- CrossM_013.png
+2 p- CrossM_012.png
+2 p- CrossM_013.png
+2 p- CrossM_012.png
+2 p- CrossM_013.png
+C23
+3 p- CrossM_014.png
+3 p- CrossM_015.png
+3 p- CrossM_016.png
+3 p- CrossM_017.png
+C37
+3 p- CrossM_018.png
+4 p- CrossM_019.png
+3 p- CrossM_020.png
+3 p- CrossM_029.png
+3 p- CrossM_021.png
+C06
+1 p- CrossM_000.png
+C0D
+~~~
+/// - Mode 7
+C02
+1 p- CrossM_000.png
+C0E
+3 p- CrossM_030.png
+1 p- CrossM_031.png
+C01
+3 p- CrossM_030.png
+1 p- CrossM_000.png
+C0D
+~~~
+/// - Mode 8
+C02
+1 p- CrossM_000.png
+C0E
+3 p- CrossM_030.png
+1 p- CrossM_031.png
+C01
+3 p- CrossM_030.png
+1 p- CrossM_000.png
+C0D
+~~~
+/// - Mode 9
+1 p- CrossM_000.png
+C01
+~~~
+/// - Mode 10
+1 p- CrossM_000.png
+C01
+~~~
+/// - Mode 11
+1 p- CrossM_000.png
+C01
+~~~
+/// - Mode 12
+C03
+C07
+1 p- CrossM_000.png
+6 p- CrossM_001.png
+3 p- CrossM_002.png
+3 p- CrossM_003.png
+6 p- CrossM_004.png
+C37
+12 p- CrossM_005.png
+2 p- CrossM_006.png
+C05
+3 p- CrossM_007.png
+1 p- CrossM_008.png
+C01
+6 p- CrossM_009.png
+3 p- CrossM_010.png
+6 p- CrossM_011.png
+3 p- CrossM_012.png
+3 p- CrossM_013.png
+2 p- CrossM_012.png
+2 p- CrossM_013.png
+2 p- CrossM_012.png
+2 p- CrossM_013.png
+C23
+3 p- CrossM_014.png
+3 p- CrossM_015.png
+3 p- CrossM_016.png
+3 p- CrossM_017.png
+C37
+3 p- CrossM_018.png
+4 p- CrossM_019.png
+3 p- CrossM_020.png
+3 p- CrossM_002.png
+3 p- CrossM_021.png
+C06
+1 p- CrossM_000.png
+C0D
+~~~
+/// - End of animation

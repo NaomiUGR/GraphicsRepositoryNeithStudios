@@ -1,0 +1,259 @@
+/// - Mode 1
+C03
+C07
+1 p- Staff2_000.png
+C23
+3 p- Staff2_001.png
+4 p- Staff2_002.png
+6 p- Staff2_003.png
+C4B
+4 p- Staff2_004.png
+4 p- Staff2_005.png
+4 p- Staff2_006.png
+4 p- Staff2_004.png
+4 p- Staff2_007.png
+4 p- Staff2_005.png
+6 p- Staff2_004.png
+3 p- Staff2_008.png
+2 p- Staff2_009.png
+2 p- Staff2_010.png
+2 p- Staff2_011.png
+2 p- Staff2_012.png
+12 p- Staff2_013.png
+3 p- Staff2_014.png
+3 p- Staff2_015.png
+3 p- Staff2_016.png
+3 p- Staff2_017.png
+3 p- Staff2_018.png
+C05
+3 p- Staff2_018.png
+C01
+C23
+3 p- Staff2_019.png
+3 p- Staff2_002.png
+3 p- Staff2_001.png
+1 p- Staff2_000.png
+C06
+C0D
+~~~
+/// - Mode 3
+C03
+C07
+1 p- Staff2_000.png
+C23
+3 p- Staff2_001.png
+4 p- Staff2_002.png
+6 p- Staff2_003.png
+C3A
+5 p- Staff2_020.png
+5 p- Staff2_021.png
+5 p- Staff2_022.png
+4 p- Staff2_023.png
+4 p- Staff2_024.png
+4 p- Staff2_025.png
+4 p- Staff2_026.png
+4 p- Staff2_027.png
+4 p- Staff2_028.png
+4 p- Staff2_027.png
+4 p- Staff2_028.png
+4 p- Staff2_027.png
+3 p- Staff2_029.png
+2 p- Staff2_030.png
+2 p- Staff2_031.png
+2 p- Staff2_032.png
+2 p- Staff2_033.png
+6 p- Staff2_034.png
+4 p- Staff2_035.png
+4 p- Staff2_034.png
+4 p- Staff2_036.png
+5 p- Staff2_034.png
+2 p- Staff2_035.png
+2 p- Staff2_034.png
+2 p- Staff2_036.png
+4 p- Staff2_034.png
+2 p- Staff2_035.png
+2 p- Staff2_036.png
+4 p- Staff2_034.png
+3 p- Staff2_014.png
+3 p- Staff2_037.png
+3 p- Staff2_038.png
+3 p- Staff2_039.png
+3 p- Staff2_040.png
+C05
+L
+3 p- Staff2_040.png
+C01
+C23
+3 p- Staff2_019.png
+3 p- Staff2_002.png
+3 p- Staff2_001.png
+1 p- Staff2_000.png
+C06
+C0D
+~~~
+/// - Mode 5
+C03
+C07
+1 p- Staff2_000.png
+C23
+3 p- Staff2_001.png
+4 p- Staff2_002.png
+6 p- Staff2_003.png
+C4B
+4 p- Staff2_004.png
+4 p- Staff2_005.png
+4 p- Staff2_006.png
+4 p- Staff2_004.png
+4 p- Staff2_007.png
+4 p- Staff2_005.png
+6 p- Staff2_004.png
+3 p- Staff2_008.png
+2 p- Staff2_009.png
+2 p- Staff2_010.png
+2 p- Staff2_011.png
+2 p- Staff2_012.png
+12 p- Staff2_013.png
+3 p- Staff2_014.png
+3 p- Staff2_015.png
+3 p- Staff2_016.png
+3 p- Staff2_017.png
+3 p- Staff2_018.png
+C05
+3 p- Staff2_018.png
+C01
+C23
+3 p- Staff2_019.png
+3 p- Staff2_002.png
+3 p- Staff2_001.png
+1 p- Staff2_000.png
+C06
+C0D
+~~~
+/// - Mode 6
+C03
+C07
+1 p- Staff2_000.png
+C23
+3 p- Staff2_001.png
+4 p- Staff2_002.png
+6 p- Staff2_003.png
+C3A
+5 p- Staff2_020.png
+5 p- Staff2_021.png
+5 p- Staff2_022.png
+4 p- Staff2_023.png
+4 p- Staff2_024.png
+4 p- Staff2_025.png
+4 p- Staff2_026.png
+4 p- Staff2_027.png
+4 p- Staff2_028.png
+4 p- Staff2_027.png
+4 p- Staff2_028.png
+4 p- Staff2_027.png
+3 p- Staff2_029.png
+2 p- Staff2_030.png
+2 p- Staff2_031.png
+2 p- Staff2_032.png
+2 p- Staff2_033.png
+6 p- Staff2_034.png
+4 p- Staff2_035.png
+4 p- Staff2_034.png
+4 p- Staff2_036.png
+5 p- Staff2_034.png
+2 p- Staff2_035.png
+2 p- Staff2_034.png
+2 p- Staff2_036.png
+4 p- Staff2_034.png
+2 p- Staff2_035.png
+2 p- Staff2_036.png
+4 p- Staff2_034.png
+3 p- Staff2_014.png
+3 p- Staff2_037.png
+3 p- Staff2_038.png
+3 p- Staff2_039.png
+3 p- Staff2_040.png
+C05
+L
+3 p- Staff2_040.png
+C01
+C23
+3 p- Staff2_019.png
+3 p- Staff2_002.png
+3 p- Staff2_001.png
+1 p- Staff2_000.png
+C06
+C0D
+~~~
+/// - Mode 7
+C02
+1 p- Staff2_000.png
+C0E
+6 p- Staff2_041.png
+1 p- Staff2_042.png
+C01
+6 p- Staff2_041.png
+1 p- Staff2_000.png
+C0D
+~~~
+/// - Mode 8
+C02
+1 p- Staff2_000.png
+C0E
+6 p- Staff2_041.png
+1 p- Staff2_042.png
+C01
+6 p- Staff2_041.png
+1 p- Staff2_000.png
+C0D
+~~~
+/// - Mode 9
+1 p- Staff2_000.png
+C01
+~~~
+/// - Mode 10
+1 p- Staff2_000.png
+C01
+~~~
+/// - Mode 11
+1 p- Staff2_000.png
+C01
+~~~
+/// - Mode 12
+C03
+C07
+1 p- Staff2_000.png
+C23
+3 p- Staff2_001.png
+4 p- Staff2_002.png
+6 p- Staff2_003.png
+C4B
+4 p- Staff2_004.png
+4 p- Staff2_005.png
+4 p- Staff2_006.png
+4 p- Staff2_004.png
+4 p- Staff2_007.png
+4 p- Staff2_005.png
+6 p- Staff2_004.png
+3 p- Staff2_008.png
+2 p- Staff2_009.png
+2 p- Staff2_010.png
+2 p- Staff2_011.png
+2 p- Staff2_012.png
+12 p- Staff2_013.png
+3 p- Staff2_014.png
+3 p- Staff2_015.png
+3 p- Staff2_016.png
+3 p- Staff2_017.png
+3 p- Staff2_018.png
+C05
+3 p- Staff2_018.png
+C01
+C23
+3 p- Staff2_019.png
+3 p- Staff2_002.png
+3 p- Staff2_001.png
+1 p- Staff2_000.png
+C06
+C0D
+~~~
+/// - End of animation

@@ -1,0 +1,269 @@
+#######################################################
+#D8 CrossF Sniper Bow
+#
+#When importing to FEditorAdv delete # and after each line.
+#######################################################
+/// - Mode 1               #Melee Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- CrossF_000.png
+6 p- CrossF_001.png
+3 p- CrossF_002.png
+3 p- CrossF_003.png
+6 p- CrossF_004.png
+C37                               #Play sword clicking SFE
+12 p- CrossF_005.png
+2 p- CrossF_006.png
+C05                               #Call spell associated with equipped weapon
+3 p- CrossF_007.png
+1 p- CrossF_008.png
+C01                               #NOP
+6 p- CrossF_009.png
+3 p- CrossF_010.png
+6 p- CrossF_011.png
+3 p- CrossF_012.png
+3 p- CrossF_013.png
+2 p- CrossF_012.png
+2 p- CrossF_013.png
+2 p- CrossF_012.png
+2 p- CrossF_013.png
+C23                               #Play shorter sword swinging SFE
+3 p- CrossF_014.png
+3 p- CrossF_015.png
+3 p- CrossF_016.png
+3 p- CrossF_017.png
+C37                               #Play sword clicking SFE
+3 p- CrossF_018.png
+4 p- CrossF_019.png
+3 p- CrossF_020.png
+3 p- CrossF_002.png
+3 p- CrossF_021.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- CrossF_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 3               #Melee Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- CrossF_000.png
+6 p- CrossF_022.png
+6 p- CrossF_023.png
+C22                               #Play short sword swinging SFE
+4 p- CrossF_024.png
+3 p- CrossF_025.png
+2 p- CrossF_026.png
+3 p- CrossF_027.png
+C22                               #Play short sword swinging SFE
+4 p- CrossF_024.png
+3 p- CrossF_025.png
+2 p- CrossF_026.png
+3 p- CrossF_027.png
+C22                               #Play short sword swinging SFE
+4 p- CrossF_024.png
+3 p- CrossF_025.png
+2 p- CrossF_026.png
+3 p- CrossF_027.png
+C22                               #Play short sword swinging SFE
+2 p- CrossF_028.png
+2 p- CrossF_029.png
+3 p- CrossF_030.png
+C37                               #Play sword clicking SFE
+12 p- CrossF_005.png
+2 p- CrossF_006.png
+C05                               #Call spell associated with equipped weapon
+3 p- CrossF_007.png
+1 p- CrossF_008.png
+C01                               #NOP
+6 p- CrossF_009.png
+3 p- CrossF_010.png
+6 p- CrossF_011.png
+3 p- CrossF_012.png
+3 p- CrossF_013.png
+2 p- CrossF_012.png
+2 p- CrossF_013.png
+2 p- CrossF_012.png
+2 p- CrossF_013.png
+C23                               #Play shorter sword swinging SFE
+3 p- CrossF_014.png
+3 p- CrossF_015.png
+3 p- CrossF_016.png
+3 p- CrossF_017.png
+C37                               #Play sword clicking SFE
+3 p- CrossF_018.png
+4 p- CrossF_019.png
+3 p- CrossF_003.png
+3 p- CrossF_002.png
+3 p- CrossF_021.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- CrossF_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 5               #Ranged Animation 
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- CrossF_000.png
+6 p- CrossF_001.png
+3 p- CrossF_002.png
+3 p- CrossF_003.png
+6 p- CrossF_004.png
+C37                               #Play sword clicking SFE
+12 p- CrossF_005.png
+2 p- CrossF_006.png
+C05                               #Call spell associated with equipped weapon
+3 p- CrossF_007.png
+1 p- CrossF_008.png
+C01                               #NOP
+6 p- CrossF_009.png
+3 p- CrossF_010.png
+6 p- CrossF_011.png
+3 p- CrossF_012.png
+3 p- CrossF_013.png
+2 p- CrossF_012.png
+2 p- CrossF_013.png
+2 p- CrossF_012.png
+2 p- CrossF_013.png
+C23                               #Play shorter sword swinging SFE
+3 p- CrossF_014.png
+3 p- CrossF_015.png
+3 p- CrossF_016.png
+3 p- CrossF_017.png
+C37                               #Play sword clicking SFE
+3 p- CrossF_018.png
+4 p- CrossF_019.png
+3 p- CrossF_020.png
+3 p- CrossF_002.png
+3 p- CrossF_021.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- CrossF_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 6               #Ranged Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- CrossF_000.png
+6 p- CrossF_022.png
+6 p- CrossF_023.png
+C22                               #Play short sword swinging SFE
+4 p- CrossF_024.png
+3 p- CrossF_025.png
+2 p- CrossF_026.png
+3 p- CrossF_027.png
+C22                               #Play short sword swinging SFE
+4 p- CrossF_024.png
+3 p- CrossF_025.png
+2 p- CrossF_026.png
+3 p- CrossF_027.png
+C22                               #Play short sword swinging SFE
+4 p- CrossF_024.png
+3 p- CrossF_025.png
+2 p- CrossF_026.png
+3 p- CrossF_027.png
+C22                               #Play short sword swinging SFE
+2 p- CrossF_028.png
+2 p- CrossF_029.png
+3 p- CrossF_030.png
+C37                               #Play sword clicking SFE
+12 p- CrossF_005.png
+2 p- CrossF_006.png
+C05                               #Call spell associated with equipped weapon
+3 p- CrossF_007.png
+1 p- CrossF_008.png
+C01                               #NOP
+6 p- CrossF_009.png
+3 p- CrossF_010.png
+6 p- CrossF_011.png
+3 p- CrossF_012.png
+3 p- CrossF_013.png
+2 p- CrossF_012.png
+2 p- CrossF_013.png
+2 p- CrossF_012.png
+2 p- CrossF_013.png
+C23                               #Play shorter sword swinging SFE
+3 p- CrossF_014.png
+3 p- CrossF_015.png
+3 p- CrossF_016.png
+3 p- CrossF_017.png
+C37                               #Play sword clicking SFE
+3 p- CrossF_018.png
+4 p- CrossF_019.png
+3 p- CrossF_003.png
+3 p- CrossF_002.png
+3 p- CrossF_021.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- CrossF_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 7               #Dodge Melee Attack
+C02                               #Start of dodge
+1 p- CrossF_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- CrossF_031.png
+1 p- CrossF_032.png
+C01                               #NOP
+3 p- CrossF_031.png
+1 p- CrossF_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 8               #Dodge Ranged Attack
+C02                               #Start of dodge
+1 p- CrossF_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- CrossF_031.png
+1 p- CrossF_032.png
+C01                               #NOP
+3 p- CrossF_031.png
+1 p- CrossF_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 9               #Equiped with Melee Weapon
+1 p- CrossF_000.png
+C01                               #NOP
+~~~
+/// - Mode 10               #Standing motions
+1 p- CrossF_000.png
+C01                               #NOP
+~~~
+/// - Mode 11               #Equiped with Ranged weapon
+1 p- CrossF_000.png
+C01                               #NOP
+~~~
+/// - Mode 12               #Attack Missed Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- CrossF_000.png
+6 p- CrossF_001.png
+3 p- CrossF_002.png
+3 p- CrossF_003.png
+6 p- CrossF_004.png
+C37                               #Play sword clicking SFE
+12 p- CrossF_005.png
+2 p- CrossF_006.png
+C05                               #Call spell associated with equipped weapon
+3 p- CrossF_007.png
+1 p- CrossF_008.png
+C01                               #NOP
+6 p- CrossF_009.png
+3 p- CrossF_010.png
+6 p- CrossF_011.png
+3 p- CrossF_012.png
+3 p- CrossF_013.png
+2 p- CrossF_012.png
+2 p- CrossF_013.png
+2 p- CrossF_012.png
+2 p- CrossF_013.png
+C23                               #Play shorter sword swinging SFE
+3 p- CrossF_014.png
+3 p- CrossF_015.png
+3 p- CrossF_016.png
+3 p- CrossF_017.png
+C37                               #Play sword clicking SFE
+3 p- CrossF_018.png
+4 p- CrossF_019.png
+3 p- CrossF_020.png
+3 p- CrossF_002.png
+3 p- CrossF_021.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- CrossF_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - End of animation

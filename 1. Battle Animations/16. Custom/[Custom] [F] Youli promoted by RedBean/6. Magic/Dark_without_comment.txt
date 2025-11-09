@@ -1,0 +1,324 @@
+/// - Mode 1
+C03
+C07
+1 p- Dark_000.png
+C23
+3 p- Dark_001.png
+4 p- Dark_002.png
+6 p- Dark_003.png
+C4B
+4 p- Dark_004.png
+4 p- Dark_005.png
+4 p- Dark_006.png
+4 p- Dark_007.png
+4 p- Dark_008.png
+4 p- Dark_009.png
+4 p- Dark_010.png
+4 p- Dark_009.png
+4 p- Dark_010.png
+4 p- Dark_011.png
+4 p- Dark_012.png
+4 p- Dark_013.png
+4 p- Dark_014.png
+C4D
+4 p- Dark_015.png
+12 p- Dark_016.png
+3 p- Dark_017.png
+6 p- Dark_018.png
+C05
+L
+4 p- Dark_019.png
+4 p- Dark_020.png
+4 p- Dark_021.png
+4 p- Dark_022.png
+3 p- Dark_018.png
+C01
+3 p- Dark_017.png
+3 p- Dark_016.png
+3 p- Dark_014.png
+3 p- Dark_012.png
+3 p- Dark_010.png
+3 p- Dark_008.png
+3 p- Dark_004.png
+3 p- Dark_003.png
+3 p- Dark_002.png
+3 p- Dark_001.png
+1 p- Dark_000.png
+C06
+C0D
+~~~
+/// - Mode 3
+C03
+C07
+1 p- Dark_000.png
+3 p- Dark_001.png
+4 p- Dark_002.png
+6 p- Dark_003.png
+C3A
+5 p- Dark_023.png
+5 p- Dark_024.png
+5 p- Dark_025.png
+4 p- Dark_026.png
+4 p- Dark_027.png
+4 p- Dark_004.png
+4 p- Dark_005.png
+4 p- Dark_006.png
+4 p- Dark_007.png
+4 p- Dark_008.png
+4 p- Dark_009.png
+4 p- Dark_010.png
+4 p- Dark_012.png
+4 p- Dark_014.png
+C4D
+6 p- Dark_016.png
+4 p- Dark_028.png
+12 p- Dark_029.png
+C4F
+6 p- Dark_030.png
+6 p- Dark_031.png
+6 p- Dark_032.png
+6 p- Dark_033.png
+6 p- Dark_034.png
+6 p- Dark_033.png
+6 p- Dark_035.png
+6 p- Dark_036.png
+6 p- Dark_037.png
+6 p- Dark_038.png
+6 p- Dark_039.png
+6 p- Dark_038.png
+6 p- Dark_040.png
+6 p- Dark_036.png
+6 p- Dark_037.png
+6 p- Dark_038.png
+6 p- Dark_039.png
+12 p- Dark_034.png
+12 p- Dark_029.png
+4 p- Dark_028.png
+3 p- Dark_017.png
+6 p- Dark_018.png
+C05
+L
+4 p- Dark_019.png
+4 p- Dark_020.png
+4 p- Dark_021.png
+4 p- Dark_022.png
+3 p- Dark_018.png
+C01
+3 p- Dark_017.png
+3 p- Dark_015.png
+3 p- Dark_013.png
+3 p- Dark_011.png
+3 p- Dark_009.png
+3 p- Dark_007.png
+3 p- Dark_004.png
+3 p- Dark_003.png
+3 p- Dark_002.png
+3 p- Dark_001.png
+1 p- Dark_000.png
+C06
+C0D
+~~~
+/// - Mode 5
+C03
+C07
+1 p- Dark_000.png
+C23
+3 p- Dark_001.png
+4 p- Dark_002.png
+6 p- Dark_003.png
+C4B
+4 p- Dark_004.png
+4 p- Dark_005.png
+4 p- Dark_006.png
+4 p- Dark_007.png
+4 p- Dark_008.png
+4 p- Dark_009.png
+4 p- Dark_010.png
+4 p- Dark_009.png
+4 p- Dark_010.png
+4 p- Dark_011.png
+4 p- Dark_012.png
+4 p- Dark_013.png
+4 p- Dark_014.png
+C4D
+4 p- Dark_015.png
+12 p- Dark_016.png
+3 p- Dark_017.png
+6 p- Dark_018.png
+C05
+L
+4 p- Dark_019.png
+4 p- Dark_020.png
+4 p- Dark_021.png
+4 p- Dark_022.png
+3 p- Dark_018.png
+C01
+3 p- Dark_017.png
+3 p- Dark_016.png
+3 p- Dark_014.png
+3 p- Dark_012.png
+3 p- Dark_010.png
+3 p- Dark_008.png
+3 p- Dark_004.png
+3 p- Dark_003.png
+3 p- Dark_002.png
+3 p- Dark_001.png
+1 p- Dark_000.png
+C06
+C0D
+~~~
+/// - Mode 6
+C03
+C07
+1 p- Dark_000.png
+3 p- Dark_001.png
+4 p- Dark_002.png
+6 p- Dark_003.png
+C3A
+5 p- Dark_023.png
+5 p- Dark_024.png
+5 p- Dark_025.png
+4 p- Dark_026.png
+4 p- Dark_027.png
+4 p- Dark_004.png
+4 p- Dark_005.png
+4 p- Dark_006.png
+4 p- Dark_007.png
+4 p- Dark_008.png
+4 p- Dark_009.png
+4 p- Dark_010.png
+4 p- Dark_012.png
+4 p- Dark_014.png
+C4D
+6 p- Dark_016.png
+4 p- Dark_028.png
+12 p- Dark_029.png
+C4F
+6 p- Dark_030.png
+6 p- Dark_031.png
+6 p- Dark_032.png
+6 p- Dark_033.png
+6 p- Dark_034.png
+6 p- Dark_033.png
+6 p- Dark_035.png
+6 p- Dark_036.png
+6 p- Dark_037.png
+6 p- Dark_038.png
+6 p- Dark_039.png
+6 p- Dark_038.png
+6 p- Dark_040.png
+6 p- Dark_036.png
+6 p- Dark_037.png
+6 p- Dark_038.png
+6 p- Dark_039.png
+12 p- Dark_034.png
+12 p- Dark_029.png
+4 p- Dark_028.png
+3 p- Dark_017.png
+6 p- Dark_018.png
+C05
+L
+4 p- Dark_019.png
+4 p- Dark_020.png
+4 p- Dark_021.png
+4 p- Dark_022.png
+3 p- Dark_018.png
+C01
+3 p- Dark_017.png
+3 p- Dark_015.png
+3 p- Dark_013.png
+3 p- Dark_011.png
+3 p- Dark_009.png
+3 p- Dark_007.png
+3 p- Dark_004.png
+3 p- Dark_003.png
+3 p- Dark_002.png
+3 p- Dark_001.png
+1 p- Dark_000.png
+C06
+C0D
+~~~
+/// - Mode 7
+C02
+1 p- Dark_000.png
+C0E
+6 p- Dark_041.png
+1 p- Dark_042.png
+C01
+6 p- Dark_041.png
+1 p- Dark_000.png
+C0D
+~~~
+/// - Mode 8
+C02
+1 p- Dark_000.png
+C0E
+6 p- Dark_041.png
+1 p- Dark_042.png
+C01
+6 p- Dark_041.png
+1 p- Dark_000.png
+C0D
+~~~
+/// - Mode 9
+1 p- Dark_000.png
+C01
+~~~
+/// - Mode 10
+1 p- Dark_000.png
+C01
+~~~
+/// - Mode 11
+1 p- Dark_000.png
+C01
+~~~
+/// - Mode 12
+C03
+C07
+1 p- Dark_000.png
+C23
+3 p- Dark_001.png
+4 p- Dark_002.png
+6 p- Dark_003.png
+C4B
+4 p- Dark_004.png
+4 p- Dark_005.png
+4 p- Dark_006.png
+4 p- Dark_007.png
+4 p- Dark_008.png
+4 p- Dark_009.png
+4 p- Dark_010.png
+4 p- Dark_009.png
+4 p- Dark_010.png
+4 p- Dark_011.png
+4 p- Dark_012.png
+4 p- Dark_013.png
+4 p- Dark_014.png
+C4D
+4 p- Dark_015.png
+12 p- Dark_016.png
+3 p- Dark_017.png
+6 p- Dark_018.png
+C05
+L
+4 p- Dark_019.png
+4 p- Dark_020.png
+4 p- Dark_021.png
+4 p- Dark_022.png
+3 p- Dark_018.png
+C01
+3 p- Dark_017.png
+3 p- Dark_016.png
+3 p- Dark_014.png
+3 p- Dark_012.png
+3 p- Dark_010.png
+3 p- Dark_008.png
+3 p- Dark_004.png
+3 p- Dark_003.png
+3 p- Dark_002.png
+3 p- Dark_001.png
+1 p- Dark_000.png
+C06
+C0D
+~~~
+/// - End of animation

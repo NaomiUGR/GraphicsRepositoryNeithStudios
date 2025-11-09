@@ -1,0 +1,329 @@
+/// - Mode 1
+C03
+C07
+1 p- HandAxs_000.png
+C23
+3 p- HandAxs_001.png
+4 p- HandAxs_002.png
+6 p- HandAxs_003.png
+C4B
+5 p- HandAxs_004.png
+5 p- HandAxs_005.png
+5 p- HandAxs_006.png
+5 p- HandAxs_007.png
+5 p- HandAxs_008.png
+4 p- HandAxs_005.png
+4 p- HandAxs_006.png
+4 p- HandAxs_007.png
+4 p- HandAxs_008.png
+2 p- HandAxs_005.png
+2 p- HandAxs_006.png
+2 p- HandAxs_007.png
+2 p- HandAxs_008.png
+2 p- HandAxs_009.png
+2 p- HandAxs_010.png
+2 p- HandAxs_011.png
+2 p- HandAxs_012.png
+6 p- HandAxs_013.png
+C22
+3 p- HandAxs_014.png
+12 p- HandAxs_015.png
+C42
+3 p- HandAxs_016.png
+3 p- HandAxs_017.png
+12 p- HandAxs_018.png
+C41
+C05
+3 p- HandAxs_019.png
+3 p- HandAxs_020.png
+3 p- HandAxs_021.png
+3 p- HandAxs_022.png
+C13
+C01
+12 p- HandAxs_015.png
+3 p- HandAxs_014.png
+6 p- HandAxs_013.png
+2 p- HandAxs_012.png
+2 p- HandAxs_011.png
+2 p- HandAxs_010.png
+2 p- HandAxs_009.png
+2 p- HandAxs_005.png
+2 p- HandAxs_006.png
+2 p- HandAxs_007.png
+2 p- HandAxs_008.png
+2 p- HandAxs_004.png
+6 p- HandAxs_003.png
+C22
+3 p- HandAxs_002.png
+3 p- HandAxs_001.png
+1 p- HandAxs_000.png
+C06
+C0D
+~~~
+/// - Mode 3
+C03
+C07
+1 p- HandAxs_000.png
+C23
+3 p- HandAxs_001.png
+4 p- HandAxs_002.png
+6 p- HandAxs_003.png
+C3A
+5 p- HandAxs_023.png
+5 p- HandAxs_024.png
+5 p- HandAxs_025.png
+4 p- HandAxs_026.png
+4 p- HandAxs_027.png
+4 p- HandAxs_028.png
+4 p- HandAxs_029.png
+4 p- HandAxs_030.png
+4 p- HandAxs_031.png
+12 p- HandAxs_032.png
+4 p- HandAxs_033.png
+12 p- HandAxs_034.png
+4 p- HandAxs_035.png
+12 p- HandAxs_036.png
+4 p- HandAxs_035.png
+12 p- HandAxs_034.png
+4 p- HandAxs_035.png
+26 p- HandAxs_036.png
+20 p- HandAxs_034.png
+3 p- HandAxs_037.png
+3 p- HandAxs_038.png
+12 p- HandAxs_039.png
+2 p- HandAxs_040.png
+2 p- HandAxs_041.png
+C41
+C05
+3 p- HandAxs_042.png
+3 p- HandAxs_043.png
+C13
+3 p- HandAxs_037.png
+3 p- HandAxs_038.png
+12 p- HandAxs_039.png
+C01
+4 p- HandAxs_033.png
+C22
+12 p- HandAxs_032.png
+4 p- HandAxs_029.png
+4 p- HandAxs_028.png
+6 p- HandAxs_003.png
+3 p- HandAxs_002.png
+3 p- HandAxs_001.png
+1 p- HandAxs_000.png
+C06
+C0D
+~~~
+/// - Mode 5
+C03
+C07
+1 p- HandAxs_000.png
+C23
+3 p- HandAxs_001.png
+4 p- HandAxs_002.png
+6 p- HandAxs_003.png
+C4B
+5 p- HandAxs_004.png
+5 p- HandAxs_005.png
+5 p- HandAxs_006.png
+5 p- HandAxs_007.png
+5 p- HandAxs_008.png
+4 p- HandAxs_005.png
+4 p- HandAxs_006.png
+4 p- HandAxs_007.png
+4 p- HandAxs_008.png
+2 p- HandAxs_005.png
+2 p- HandAxs_006.png
+2 p- HandAxs_007.png
+2 p- HandAxs_008.png
+2 p- HandAxs_009.png
+2 p- HandAxs_010.png
+2 p- HandAxs_011.png
+2 p- HandAxs_012.png
+6 p- HandAxs_013.png
+C22
+3 p- HandAxs_014.png
+12 p- HandAxs_015.png
+C42
+3 p- HandAxs_016.png
+3 p- HandAxs_017.png
+12 p- HandAxs_018.png
+C41
+C05
+3 p- HandAxs_019.png
+3 p- HandAxs_020.png
+3 p- HandAxs_021.png
+3 p- HandAxs_022.png
+C13
+C01
+12 p- HandAxs_015.png
+3 p- HandAxs_014.png
+6 p- HandAxs_013.png
+2 p- HandAxs_012.png
+2 p- HandAxs_011.png
+2 p- HandAxs_010.png
+2 p- HandAxs_009.png
+2 p- HandAxs_005.png
+2 p- HandAxs_006.png
+2 p- HandAxs_007.png
+2 p- HandAxs_008.png
+2 p- HandAxs_004.png
+6 p- HandAxs_003.png
+C22
+3 p- HandAxs_002.png
+3 p- HandAxs_001.png
+1 p- HandAxs_000.png
+C06
+C0D
+~~~
+/// - Mode 6
+C03
+C07
+1 p- HandAxs_000.png
+C23
+3 p- HandAxs_001.png
+4 p- HandAxs_002.png
+6 p- HandAxs_003.png
+C3A
+5 p- HandAxs_023.png
+5 p- HandAxs_024.png
+5 p- HandAxs_025.png
+4 p- HandAxs_026.png
+4 p- HandAxs_027.png
+4 p- HandAxs_028.png
+4 p- HandAxs_029.png
+4 p- HandAxs_030.png
+4 p- HandAxs_031.png
+12 p- HandAxs_032.png
+4 p- HandAxs_033.png
+12 p- HandAxs_034.png
+4 p- HandAxs_035.png
+12 p- HandAxs_036.png
+4 p- HandAxs_035.png
+12 p- HandAxs_034.png
+4 p- HandAxs_035.png
+26 p- HandAxs_036.png
+20 p- HandAxs_034.png
+3 p- HandAxs_037.png
+3 p- HandAxs_038.png
+12 p- HandAxs_039.png
+2 p- HandAxs_040.png
+2 p- HandAxs_041.png
+C41
+C05
+3 p- HandAxs_042.png
+3 p- HandAxs_043.png
+C13
+3 p- HandAxs_037.png
+3 p- HandAxs_038.png
+12 p- HandAxs_039.png
+C01
+4 p- HandAxs_033.png
+C22
+12 p- HandAxs_032.png
+4 p- HandAxs_029.png
+4 p- HandAxs_028.png
+6 p- HandAxs_003.png
+3 p- HandAxs_002.png
+3 p- HandAxs_001.png
+1 p- HandAxs_000.png
+C06
+C0D
+~~~
+/// - Mode 7
+C02
+1 p- HandAxs_000.png
+C0E
+6 p- HandAxs_044.png
+1 p- HandAxs_045.png
+C01
+6 p- HandAxs_044.png
+1 p- HandAxs_000.png
+C0D
+~~~
+/// - Mode 8
+C02
+1 p- HandAxs_000.png
+C0E
+6 p- HandAxs_044.png
+1 p- HandAxs_045.png
+C01
+6 p- HandAxs_044.png
+1 p- HandAxs_000.png
+C0D
+~~~
+/// - Mode 9
+1 p- HandAxs_000.png
+C01
+~~~
+/// - Mode 10
+1 p- HandAxs_000.png
+C01
+~~~
+/// - Mode 11
+1 p- HandAxs_000.png
+C01
+~~~
+/// - Mode 12
+C03
+C07
+1 p- HandAxs_000.png
+C23
+3 p- HandAxs_001.png
+4 p- HandAxs_002.png
+6 p- HandAxs_003.png
+C4B
+5 p- HandAxs_004.png
+5 p- HandAxs_005.png
+5 p- HandAxs_006.png
+5 p- HandAxs_007.png
+5 p- HandAxs_008.png
+4 p- HandAxs_005.png
+4 p- HandAxs_006.png
+4 p- HandAxs_007.png
+4 p- HandAxs_008.png
+2 p- HandAxs_005.png
+2 p- HandAxs_006.png
+2 p- HandAxs_007.png
+2 p- HandAxs_008.png
+2 p- HandAxs_009.png
+2 p- HandAxs_010.png
+2 p- HandAxs_011.png
+2 p- HandAxs_012.png
+6 p- HandAxs_013.png
+C22
+3 p- HandAxs_014.png
+12 p- HandAxs_015.png
+C42
+3 p- HandAxs_016.png
+3 p- HandAxs_017.png
+12 p- HandAxs_018.png
+C41
+C05
+3 p- HandAxs_019.png
+3 p- HandAxs_020.png
+3 p- HandAxs_021.png
+3 p- HandAxs_022.png
+C13
+C01
+12 p- HandAxs_015.png
+3 p- HandAxs_014.png
+6 p- HandAxs_013.png
+2 p- HandAxs_012.png
+2 p- HandAxs_011.png
+2 p- HandAxs_010.png
+2 p- HandAxs_009.png
+2 p- HandAxs_005.png
+2 p- HandAxs_006.png
+2 p- HandAxs_007.png
+2 p- HandAxs_008.png
+2 p- HandAxs_004.png
+6 p- HandAxs_003.png
+C22
+3 p- HandAxs_002.png
+3 p- HandAxs_001.png
+1 p- HandAxs_000.png
+C06
+C0D
+~~~
+/// - End of animation

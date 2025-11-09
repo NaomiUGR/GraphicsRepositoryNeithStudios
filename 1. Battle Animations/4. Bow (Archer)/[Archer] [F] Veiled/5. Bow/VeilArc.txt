@@ -1,0 +1,252 @@
+#######################################################
+#28 VeilArc Archer Bow
+#
+#When importing to FEditorAdv delete # and after each line.
+#######################################################
+/// - Mode 1               #Melee Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- VeilArc_000.png
+2 p- VeilArc_001.png
+2 p- VeilArc_002.png
+2 p- VeilArc_003.png
+2 p- VeilArc_004.png
+2 p- VeilArc_005.png
+2 p- VeilArc_006.png
+2 p- VeilArc_007.png
+2 p- VeilArc_008.png
+2 p- VeilArc_009.png
+2 p- VeilArc_010.png
+2 p- VeilArc_011.png
+2 p- VeilArc_012.png
+2 p- VeilArc_013.png
+2 p- VeilArc_014.png
+C19                               #Play bow pulling SFE
+2 p- VeilArc_015.png
+20 p- VeilArc_016.png
+2 p- VeilArc_017.png
+C05                               #Call spell associated with equipped weapon
+2 p- VeilArc_018.png
+2 p- VeilArc_019.png
+1 p- VeilArc_020.png
+C01                               #NOP
+C06                               #Begin opponent's turn after hit.next code 0D.
+3 p- VeilArc_021.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 3               #Melee Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- VeilArc_000.png
+2 p- VeilArc_022.png
+4 p- VeilArc_023.png
+4 p- VeilArc_023.png
+C1B                               #Play quick "heavy step" SFE
+4 p- VeilArc_024.png
+15 p- VeilArc_025.png
+4 p- VeilArc_024.png
+15 p- VeilArc_023.png
+2 p- VeilArc_026.png
+2 p- VeilArc_027.png
+2 p- VeilArc_028.png
+4 p- VeilArc_022.png
+C1B                               #Play quick "heavy step" SFE
+2 p- VeilArc_000.png
+2 p- VeilArc_001.png
+2 p- VeilArc_002.png
+2 p- VeilArc_003.png
+2 p- VeilArc_004.png
+C23                               #Play shorter sword swinging SFE
+1 p- VeilArc_029.png
+1 p- VeilArc_030.png
+1 p- VeilArc_031.png
+1 p- VeilArc_032.png
+1 p- VeilArc_033.png
+1 p- VeilArc_034.png
+1 p- VeilArc_035.png
+C23                               #Play shorter sword swinging SFE
+1 p- VeilArc_036.png
+1 p- VeilArc_037.png
+1 p- VeilArc_038.png
+1 p- VeilArc_039.png
+1 p- VeilArc_040.png
+1 p- VeilArc_041.png
+C23                               #Play shorter sword swinging SFE
+1 p- VeilArc_042.png
+1 p- VeilArc_043.png
+1 p- VeilArc_044.png
+1 p- VeilArc_045.png
+1 p- VeilArc_046.png
+3 p- VeilArc_047.png
+2 p- VeilArc_013.png
+2 p- VeilArc_014.png
+C19                               #Play bow pulling SFE
+2 p- VeilArc_015.png
+10 p- VeilArc_016.png
+20 p- VeilArc_048.png
+2 p- VeilArc_017.png
+C05                               #Call spell associated with equipped weapon
+2 p- VeilArc_018.png
+2 p- VeilArc_019.png
+1 p- VeilArc_020.png
+C01                               #NOP
+C06                               #Begin opponent's turn after hit.next code 0D.
+3 p- VeilArc_021.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 5               #Ranged Animation 
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- VeilArc_000.png
+2 p- VeilArc_001.png
+2 p- VeilArc_002.png
+2 p- VeilArc_003.png
+2 p- VeilArc_004.png
+2 p- VeilArc_005.png
+2 p- VeilArc_006.png
+2 p- VeilArc_007.png
+2 p- VeilArc_008.png
+2 p- VeilArc_009.png
+2 p- VeilArc_010.png
+2 p- VeilArc_011.png
+2 p- VeilArc_012.png
+2 p- VeilArc_013.png
+2 p- VeilArc_014.png
+C19                               #Play bow pulling SFE
+2 p- VeilArc_015.png
+20 p- VeilArc_016.png
+2 p- VeilArc_017.png
+C05                               #Call spell associated with equipped weapon
+2 p- VeilArc_018.png
+2 p- VeilArc_019.png
+1 p- VeilArc_020.png
+C01                               #NOP
+C06                               #Begin opponent's turn after hit.next code 0D.
+3 p- VeilArc_021.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 6               #Ranged Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- VeilArc_000.png
+2 p- VeilArc_022.png
+4 p- VeilArc_023.png
+4 p- VeilArc_023.png
+C1B                               #Play quick "heavy step" SFE
+4 p- VeilArc_024.png
+15 p- VeilArc_025.png
+4 p- VeilArc_024.png
+15 p- VeilArc_023.png
+2 p- VeilArc_026.png
+2 p- VeilArc_027.png
+2 p- VeilArc_028.png
+4 p- VeilArc_022.png
+C1B                               #Play quick "heavy step" SFE
+2 p- VeilArc_000.png
+2 p- VeilArc_001.png
+2 p- VeilArc_002.png
+2 p- VeilArc_003.png
+2 p- VeilArc_004.png
+C23                               #Play shorter sword swinging SFE
+1 p- VeilArc_029.png
+1 p- VeilArc_030.png
+1 p- VeilArc_031.png
+1 p- VeilArc_032.png
+1 p- VeilArc_033.png
+1 p- VeilArc_034.png
+1 p- VeilArc_035.png
+C23                               #Play shorter sword swinging SFE
+1 p- VeilArc_036.png
+1 p- VeilArc_037.png
+1 p- VeilArc_038.png
+1 p- VeilArc_039.png
+1 p- VeilArc_040.png
+1 p- VeilArc_041.png
+C23                               #Play shorter sword swinging SFE
+1 p- VeilArc_042.png
+1 p- VeilArc_043.png
+1 p- VeilArc_044.png
+1 p- VeilArc_045.png
+1 p- VeilArc_046.png
+3 p- VeilArc_047.png
+2 p- VeilArc_013.png
+2 p- VeilArc_014.png
+C19                               #Play bow pulling SFE
+2 p- VeilArc_015.png
+10 p- VeilArc_016.png
+20 p- VeilArc_048.png
+2 p- VeilArc_017.png
+C05                               #Call spell associated with equipped weapon
+2 p- VeilArc_018.png
+2 p- VeilArc_019.png
+1 p- VeilArc_020.png
+C01                               #NOP
+C06                               #Begin opponent's turn after hit.next code 0D.
+3 p- VeilArc_021.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 7               #Dodge Melee Attack
+C18                               #Use this instead of 02 to dodge toward the foreground instead of toward the background
+1 p- VeilArc_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- VeilArc_049.png
+1 p- VeilArc_050.png
+C01                               #NOP
+3 p- VeilArc_049.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 8               #Dodge Ranged Attack
+C18                               #Use this instead of 02 to dodge toward the foreground instead of toward the background
+1 p- VeilArc_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- VeilArc_049.png
+1 p- VeilArc_050.png
+C01                               #NOP
+3 p- VeilArc_049.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 9               #Equiped with Melee Weapon
+1 p- VeilArc_000.png
+C01                               #NOP
+~~~
+/// - Mode 10               #Standing motions
+1 p- VeilArc_000.png
+C01                               #NOP
+~~~
+/// - Mode 11               #Equiped with Ranged weapon
+1 p- VeilArc_000.png
+C01                               #NOP
+~~~
+/// - Mode 12               #Attack Missed Animation
+C53                               #?
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- VeilArc_000.png
+2 p- VeilArc_001.png
+2 p- VeilArc_002.png
+2 p- VeilArc_003.png
+2 p- VeilArc_004.png
+2 p- VeilArc_005.png
+2 p- VeilArc_006.png
+2 p- VeilArc_007.png
+2 p- VeilArc_008.png
+2 p- VeilArc_009.png
+2 p- VeilArc_010.png
+2 p- VeilArc_011.png
+2 p- VeilArc_012.png
+2 p- VeilArc_013.png
+2 p- VeilArc_014.png
+C19                               #Play bow pulling SFE
+2 p- VeilArc_015.png
+20 p- VeilArc_016.png
+2 p- VeilArc_017.png
+C05                               #Call spell associated with equipped weapon
+2 p- VeilArc_018.png
+2 p- VeilArc_019.png
+1 p- VeilArc_020.png
+C01                               #NOP
+C06                               #Begin opponent's turn after hit.next code 0D.
+3 p- VeilArc_021.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - End of animation

@@ -1,0 +1,216 @@
+#######################################################
+#03 lorf_sw1 Lord Sword
+#
+#When importing to FEditorAdv delete # and after each line.
+#######################################################
+/// - Mode 1               #Melee Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- lorf_sw1_000.png
+C22                               #Play short sword swinging SFE
+2 p- lorf_sw1_001.png
+4 p- lorf_sw1_002.png
+4 p- lorf_sw1_003.png
+8 p- lorf_sw1_004.png
+4 p- lorf_sw1_005.png
+4 p- lorf_sw1_006.png
+C67                               #bonewalker move SFE
+4 p- lorf_sw1_007.png
+8 p- lorf_sw1_008.png
+4 p- lorf_sw1_009.png
+4 p- lorf_sw1_010.png
+C67                               #bonewalker move SFE
+8 p- lorf_sw1_011.png
+4 p- lorf_sw1_012.png
+16 p- lorf_sw1_013.png
+C04                               #Prepare HP depletion routine; needed to animate return to standing frame after hit; Magic only.
+C23                               #Play shorter sword swinging SFE
+2 p- lorf_sw1_014.png
+C1A                               #Normal hit
+C20                               #Play hit SFE (sounds like Knight Lord with Durandal's hit)
+1 p- lorf_sw1_015.png
+C01                               #NOP
+4 p- lorf_sw1_016.png
+4 p- lorf_sw1_017.png
+4 p- lorf_sw1_018.png
+C67                               #bonewalker move SFE
+8 p- lorf_sw1_019.png
+4 p- lorf_sw1_020.png
+4 p- lorf_sw1_021.png
+4 p- lorf_sw1_022.png
+C67                               #bonewalker move SFE
+5 p- lorf_sw1_023.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+3 p- lorf_sw1_023.png
+3 p- lorf_sw1_024.png
+1 p- lorf_sw1_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 3               #Melee Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- lorf_sw1_000.png
+4 p- lorf_sw1_024.png
+C74                               #bonewalker critical SFE
+12 p- lorf_sw1_023.png
+4 p- lorf_sw1_025.png
+C74                               #bonewalker critical SFE
+12 p- lorf_sw1_023.png
+4 p- lorf_sw1_025.png
+12 p- lorf_sw1_023.png
+4 p- lorf_sw1_025.png
+18 p- lorf_sw1_023.png
+4 p- lorf_sw1_022.png
+4 p- lorf_sw1_021.png
+C67                               #bonewalker move SFE
+4 p- lorf_sw1_020.png
+8 p- lorf_sw1_019.png
+4 p- lorf_sw1_018.png
+4 p- lorf_sw1_017.png
+C67                               #bonewalker move SFE
+12 p- lorf_sw1_026.png
+3 p- lorf_sw1_027.png
+C23                               #Play shorter sword swinging SFE
+2 p- lorf_sw1_028.png
+8 p- lorf_sw1_029.png
+C22                               #Play short sword swinging SFE
+2 p- lorf_sw1_030.png
+8 p- lorf_sw1_031.png
+C04                               #Prepare HP depletion routine; needed to animate return to standing frame after hit; Magic only.
+C23                               #Play shorter sword swinging SFE
+2 p- lorf_sw1_032.png
+C08                               #Critical hit
+C20                               #Play hit SFE (sounds like Knight Lord with Durandal's hit)
+1 p- lorf_sw1_015.png
+C01                               #NOP
+4 p- lorf_sw1_016.png
+4 p- lorf_sw1_017.png
+4 p- lorf_sw1_018.png
+C67                               #bonewalker move SFE
+8 p- lorf_sw1_019.png
+4 p- lorf_sw1_020.png
+4 p- lorf_sw1_021.png
+4 p- lorf_sw1_022.png
+C67                               #bonewalker move SFE
+5 p- lorf_sw1_023.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+3 p- lorf_sw1_023.png
+3 p- lorf_sw1_024.png
+1 p- lorf_sw1_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 5               #Ranged Animation 
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- lorf_sw1_000.png
+2 p- lorf_sw1_033.png
+C05                               #Call spell associated with equipped weapon
+1 p- lorf_sw1_034.png
+C01                               #NOP
+2 p- lorf_sw1_033.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- lorf_sw1_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 6               #Ranged Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- lorf_sw1_000.png
+2 p- lorf_sw1_033.png
+2 p- lorf_sw1_034.png
+2 p- lorf_sw1_035.png
+2 p- lorf_sw1_036.png
+2 p- lorf_sw1_035.png
+2 p- lorf_sw1_036.png
+2 p- lorf_sw1_035.png
+2 p- lorf_sw1_036.png
+2 p- lorf_sw1_035.png
+2 p- lorf_sw1_036.png
+C05                               #Call spell associated with equipped weapon
+1 p- lorf_sw1_034.png
+C01                               #NOP
+2 p- lorf_sw1_033.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+1 p- lorf_sw1_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 7               #Dodge Melee Attack
+C18                               #Use this instead of 02 to dodge toward the foreground instead of toward the background
+1 p- lorf_sw1_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+2 p- lorf_sw1_037.png
+2 p- lorf_sw1_038.png
+1 p- lorf_sw1_039.png
+C01                               #NOP
+2 p- lorf_sw1_038.png
+2 p- lorf_sw1_037.png
+1 p- lorf_sw1_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 8               #Dodge Ranged Attack
+C18                               #Use this instead of 02 to dodge toward the foreground instead of toward the background
+1 p- lorf_sw1_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+2 p- lorf_sw1_037.png
+2 p- lorf_sw1_038.png
+1 p- lorf_sw1_039.png
+C01                               #NOP
+2 p- lorf_sw1_038.png
+2 p- lorf_sw1_037.png
+1 p- lorf_sw1_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 9               #Equiped with Melee Weapon
+1 p- lorf_sw1_000.png
+C01                               #NOP
+~~~
+/// - Mode 10               #Standing motions
+1 p- lorf_sw1_000.png
+C01                               #NOP
+~~~
+/// - Mode 11               #Equiped with Ranged weapon
+1 p- lorf_sw1_000.png
+C01                               #NOP
+~~~
+/// - Mode 12               #Attack Missed Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- lorf_sw1_000.png
+C22                               #Play short sword swinging SFE
+2 p- lorf_sw1_001.png
+4 p- lorf_sw1_002.png
+4 p- lorf_sw1_003.png
+8 p- lorf_sw1_004.png
+4 p- lorf_sw1_005.png
+4 p- lorf_sw1_006.png
+C67                               #bonewalker move SFE
+4 p- lorf_sw1_007.png
+8 p- lorf_sw1_008.png
+4 p- lorf_sw1_009.png
+4 p- lorf_sw1_010.png
+C67                               #bonewalker move SFE
+8 p- lorf_sw1_011.png
+4 p- lorf_sw1_012.png
+16 p- lorf_sw1_013.png
+C04                               #Prepare HP depletion routine; needed to animate return to standing frame after hit; Magic only.
+C23                               #Play shorter sword swinging SFE
+2 p- lorf_sw1_040.png
+1 p- lorf_sw1_015.png
+C01                               #NOP
+4 p- lorf_sw1_016.png
+4 p- lorf_sw1_017.png
+4 p- lorf_sw1_018.png
+C67                               #bonewalker move SFE
+8 p- lorf_sw1_019.png
+4 p- lorf_sw1_020.png
+4 p- lorf_sw1_021.png
+4 p- lorf_sw1_022.png
+C67                               #bonewalker move SFE
+5 p- lorf_sw1_023.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+3 p- lorf_sw1_023.png
+3 p- lorf_sw1_024.png
+1 p- lorf_sw1_000.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - End of animation

@@ -1,0 +1,65 @@
+/// - Mode 1
+2 p- lorm_sp1_000.png
+C01
+~~~
+/// - Mode 3
+2 p- lorm_sp1_000.png
+C01
+~~~
+/// - Mode 5
+2 p- lorm_sp1_000.png
+C01
+~~~
+/// - Mode 6
+2 p- lorm_sp1_000.png
+C01
+~~~
+/// - Mode 7
+1 p- lorm_sp1_000.png
+C02
+3 p- lorm_sp1_001.png
+3 p- lorm_sp1_002.png
+C1B
+3 p- lorm_sp1_003.png
+C01
+4 p- lorm_sp1_004.png
+3 p- lorm_sp1_001.png
+C1B
+4 p- lorm_sp1_000.png
+3 p- lorm_sp1_000.png
+C06
+C0D
+~~~
+/// - Mode 8
+1 p- lorm_sp1_000.png
+C02
+3 p- lorm_sp1_001.png
+3 p- lorm_sp1_002.png
+C1B
+3 p- lorm_sp1_003.png
+C01
+4 p- lorm_sp1_004.png
+3 p- lorm_sp1_001.png
+C1B
+4 p- lorm_sp1_000.png
+3 p- lorm_sp1_000.png
+C06
+C0D
+~~~
+/// - Mode 9
+2 p- lorm_sp1_000.png
+C01
+~~~
+/// - Mode 10
+2 p- lorm_sp1_000.png
+C01
+~~~
+/// - Mode 11
+2 p- lorm_sp1_000.png
+C01
+~~~
+/// - Mode 12
+2 p- lorm_sp1_000.png
+C01
+~~~
+/// - End of animation

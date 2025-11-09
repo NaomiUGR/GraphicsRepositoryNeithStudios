@@ -1,0 +1,220 @@
+/// - Mode 1
+C03
+C07
+1 p- Holy_mg2_000.png
+4 p- Holy_mg2_001.png
+4 p- Holy_mg2_002.png
+4 p- Holy_mg2_003.png
+10 p- Holy_mg2_004.png
+C22
+5 p- Holy_mg2_005.png
+10 p- Holy_mg2_006.png
+C22
+4 p- Holy_mg2_007.png
+C05
+4 p- Holy_mg2_008.png
+3 p- Holy_mg2_009.png
+L
+3 p- Holy_mg2_010.png
+3 p- Holy_mg2_011.png
+3 p- Holy_mg2_012.png
+C01
+2 p- Holy_mg2_010.png
+2 p- Holy_mg2_011.png
+2 p- Holy_mg2_012.png
+3 p- Holy_mg2_013.png
+3 p- Holy_mg2_014.png
+3 p- Holy_mg2_015.png
+4 p- Holy_mg2_016.png
+4 p- Holy_mg2_017.png
+4 p- Holy_mg2_000.png
+C06
+C0D
+~~~
+/// - Mode 3
+C03
+C07
+1 p- Holy_mg2_000.png
+4 p- Holy_mg2_001.png
+4 p- Holy_mg2_002.png
+4 p- Holy_mg2_003.png
+3 p- Holy_mg2_004.png
+C49
+C2E
+3 p- Holy_mg2_018.png
+3 p- Holy_mg2_019.png
+3 p- Holy_mg2_020.png
+3 p- Holy_mg2_021.png
+3 p- Holy_mg2_022.png
+3 p- Holy_mg2_023.png
+3 p- Holy_mg2_024.png
+20 p- Holy_mg2_004.png
+C51
+C22
+5 p- Holy_mg2_005.png
+20 p- Holy_mg2_006.png
+C22
+4 p- Holy_mg2_007.png
+C05
+4 p- Holy_mg2_008.png
+3 p- Holy_mg2_009.png
+L
+3 p- Holy_mg2_010.png
+3 p- Holy_mg2_011.png
+3 p- Holy_mg2_012.png
+C01
+2 p- Holy_mg2_010.png
+2 p- Holy_mg2_011.png
+2 p- Holy_mg2_012.png
+3 p- Holy_mg2_013.png
+3 p- Holy_mg2_014.png
+3 p- Holy_mg2_015.png
+4 p- Holy_mg2_016.png
+4 p- Holy_mg2_017.png
+4 p- Holy_mg2_000.png
+C06
+C0D
+~~~
+/// - Mode 5
+C03
+C07
+1 p- Holy_mg2_000.png
+4 p- Holy_mg2_001.png
+4 p- Holy_mg2_002.png
+4 p- Holy_mg2_003.png
+10 p- Holy_mg2_004.png
+C22
+5 p- Holy_mg2_005.png
+10 p- Holy_mg2_006.png
+C22
+4 p- Holy_mg2_007.png
+C05
+4 p- Holy_mg2_008.png
+3 p- Holy_mg2_009.png
+L
+3 p- Holy_mg2_010.png
+3 p- Holy_mg2_011.png
+3 p- Holy_mg2_012.png
+C01
+2 p- Holy_mg2_010.png
+2 p- Holy_mg2_011.png
+2 p- Holy_mg2_012.png
+3 p- Holy_mg2_013.png
+3 p- Holy_mg2_014.png
+3 p- Holy_mg2_015.png
+4 p- Holy_mg2_016.png
+4 p- Holy_mg2_017.png
+4 p- Holy_mg2_000.png
+C06
+C0D
+~~~
+/// - Mode 6
+C03
+C07
+1 p- Holy_mg2_000.png
+4 p- Holy_mg2_001.png
+4 p- Holy_mg2_002.png
+4 p- Holy_mg2_003.png
+3 p- Holy_mg2_004.png
+C49
+C2E
+3 p- Holy_mg2_018.png
+3 p- Holy_mg2_019.png
+3 p- Holy_mg2_020.png
+3 p- Holy_mg2_021.png
+3 p- Holy_mg2_022.png
+3 p- Holy_mg2_023.png
+3 p- Holy_mg2_024.png
+20 p- Holy_mg2_004.png
+C51
+C22
+5 p- Holy_mg2_005.png
+20 p- Holy_mg2_006.png
+C22
+4 p- Holy_mg2_007.png
+C05
+4 p- Holy_mg2_008.png
+3 p- Holy_mg2_009.png
+L
+3 p- Holy_mg2_010.png
+3 p- Holy_mg2_011.png
+3 p- Holy_mg2_012.png
+C01
+2 p- Holy_mg2_010.png
+2 p- Holy_mg2_011.png
+2 p- Holy_mg2_012.png
+3 p- Holy_mg2_013.png
+3 p- Holy_mg2_014.png
+3 p- Holy_mg2_015.png
+4 p- Holy_mg2_016.png
+4 p- Holy_mg2_017.png
+4 p- Holy_mg2_000.png
+C06
+C0D
+~~~
+/// - Mode 7
+C02
+1 p- Holy_mg2_000.png
+C0E
+3 p- Holy_mg2_025.png
+1 p- Holy_mg2_026.png
+C01
+3 p- Holy_mg2_025.png
+C0D
+~~~
+/// - Mode 8
+C02
+1 p- Holy_mg2_000.png
+C0E
+3 p- Holy_mg2_025.png
+1 p- Holy_mg2_026.png
+C01
+3 p- Holy_mg2_025.png
+C0D
+~~~
+/// - Mode 9
+1 p- Holy_mg2_000.png
+C01
+~~~
+/// - Mode 10
+1 p- Holy_mg2_000.png
+C01
+~~~
+/// - Mode 11
+1 p- Holy_mg2_000.png
+C01
+~~~
+/// - Mode 12
+C03
+C07
+1 p- Holy_mg2_000.png
+4 p- Holy_mg2_001.png
+4 p- Holy_mg2_002.png
+4 p- Holy_mg2_003.png
+10 p- Holy_mg2_004.png
+C22
+5 p- Holy_mg2_005.png
+10 p- Holy_mg2_006.png
+C22
+4 p- Holy_mg2_007.png
+C05
+4 p- Holy_mg2_008.png
+3 p- Holy_mg2_009.png
+L
+3 p- Holy_mg2_010.png
+3 p- Holy_mg2_011.png
+3 p- Holy_mg2_012.png
+C01
+2 p- Holy_mg2_010.png
+2 p- Holy_mg2_011.png
+2 p- Holy_mg2_012.png
+3 p- Holy_mg2_013.png
+3 p- Holy_mg2_014.png
+3 p- Holy_mg2_015.png
+4 p- Holy_mg2_016.png
+4 p- Holy_mg2_017.png
+4 p- Holy_mg2_000.png
+C06
+C0D
+~~~
+/// - End of animation

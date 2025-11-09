@@ -1,0 +1,187 @@
+#######################################################
+#2C VeilSnipe Sniper Bow
+#
+#When importing to FEditorAdv delete # and after each line.
+#######################################################
+/// - Mode 1               #Melee Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- VeilSnipe_000.png
+2 p- VeilSnipe_001.png
+2 p- VeilSnipe_002.png
+2 p- VeilSnipe_003.png
+2 p- VeilSnipe_004.png
+2 p- VeilSnipe_005.png
+2 p- VeilSnipe_006.png
+2 p- VeilSnipe_007.png
+2 p- VeilSnipe_008.png
+2 p- VeilSnipe_009.png
+2 p- VeilSnipe_010.png
+C19                               #Play bow pulling SFE
+2 p- VeilSnipe_011.png
+2 p- VeilSnipe_012.png
+2 p- VeilSnipe_013.png
+3 p- VeilSnipe_014.png
+C05                               #Call spell associated with equipped weapon
+1 p- VeilSnipe_015.png
+C01                               #NOP
+2 p- VeilSnipe_015.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+4 p- VeilSnipe_016.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 3               #Melee Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- VeilSnipe_000.png
+2 p- VeilSnipe_001.png
+2 p- VeilSnipe_002.png
+2 p- VeilSnipe_003.png
+2 p- VeilSnipe_004.png
+2 p- VeilSnipe_005.png
+2 p- VeilSnipe_006.png
+2 p- VeilSnipe_007.png
+2 p- VeilSnipe_008.png
+2 p- VeilSnipe_009.png
+2 p- VeilSnipe_010.png
+C19                               #Play bow pulling SFE
+2 p- VeilSnipe_011.png
+2 p- VeilSnipe_012.png
+2 p- VeilSnipe_013.png
+3 p- VeilSnipe_014.png
+C05                               #Call spell associated with equipped weapon
+1 p- VeilSnipe_015.png
+C01                               #NOP
+2 p- VeilSnipe_015.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+4 p- VeilSnipe_016.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 5               #Ranged Animation 
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- VeilSnipe_000.png
+2 p- VeilSnipe_001.png
+2 p- VeilSnipe_002.png
+2 p- VeilSnipe_003.png
+2 p- VeilSnipe_004.png
+2 p- VeilSnipe_005.png
+2 p- VeilSnipe_006.png
+2 p- VeilSnipe_007.png
+2 p- VeilSnipe_008.png
+2 p- VeilSnipe_009.png
+2 p- VeilSnipe_010.png
+C19                               #Play bow pulling SFE
+3 p- VeilSnipe_011.png
+7 p- VeilSnipe_012.png
+10 p- VeilSnipe_013.png
+3 p- VeilSnipe_014.png
+C05                               #Call spell associated with equipped weapon
+1 p- VeilSnipe_015.png
+C01                               #NOP
+2 p- VeilSnipe_015.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+4 p- VeilSnipe_016.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 6               #Ranged Critical Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- VeilSnipe_000.png
+2 p- VeilSnipe_001.png
+2 p- VeilSnipe_002.png
+2 p- VeilSnipe_003.png
+C23                               #Play shorter sword swinging SFE
+2 p- VeilSnipe_004.png
+2 p- VeilSnipe_017.png
+2 p- VeilSnipe_018.png
+C23                               #Play shorter sword swinging SFE
+2 p- VeilSnipe_019.png
+2 p- VeilSnipe_020.png
+2 p- VeilSnipe_018.png
+C23                               #Play shorter sword swinging SFE
+2 p- VeilSnipe_019.png
+2 p- VeilSnipe_020.png
+2 p- VeilSnipe_021.png
+C23                               #Play shorter sword swinging SFE
+2 p- VeilSnipe_022.png
+2 p- VeilSnipe_023.png
+2 p- VeilSnipe_021.png
+2 p- VeilSnipe_022.png
+3 p- VeilSnipe_007.png
+3 p- VeilSnipe_008.png
+4 p- VeilSnipe_009.png
+4 p- VeilSnipe_010.png
+C19                               #Play bow pulling SFE
+5 p- VeilSnipe_011.png
+7 p- VeilSnipe_012.png
+15 p- VeilSnipe_013.png
+3 p- VeilSnipe_014.png
+C05                               #Call spell associated with equipped weapon
+1 p- VeilSnipe_015.png
+C01                               #NOP
+2 p- VeilSnipe_015.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+4 p- VeilSnipe_016.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 7               #Dodge Melee Attack
+C02                               #Start of dodge
+1 p- VeilSnipe_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- VeilSnipe_024.png
+1 p- VeilSnipe_025.png
+C01                               #NOP
+3 p- VeilSnipe_024.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 8               #Dodge Ranged Attack
+C02                               #Start of dodge
+1 p- VeilSnipe_000.png
+C0E                               #Start of dodging frames (should go after standing frame and before dodging animation)
+3 p- VeilSnipe_024.png
+1 p- VeilSnipe_025.png
+C01                               #NOP
+3 p- VeilSnipe_024.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - Mode 9               #Equiped with Melee Weapon
+1 p- VeilSnipe_000.png
+C01                               #NOP
+~~~
+/// - Mode 10               #Standing motions
+1 p- VeilSnipe_000.png
+C01                               #NOP
+~~~
+/// - Mode 11               #Equiped with Ranged weapon
+1 p- VeilSnipe_000.png
+C01                               #NOP
+~~~
+/// - Mode 12               #Attack Missed Animation
+C03                               #Start attack animation; need 07 right after this.
+C07                               #Start attack animation; need 03 right before this.
+1 p- VeilSnipe_000.png
+2 p- VeilSnipe_001.png
+2 p- VeilSnipe_002.png
+2 p- VeilSnipe_003.png
+2 p- VeilSnipe_004.png
+2 p- VeilSnipe_005.png
+2 p- VeilSnipe_006.png
+2 p- VeilSnipe_007.png
+2 p- VeilSnipe_008.png
+2 p- VeilSnipe_009.png
+2 p- VeilSnipe_010.png
+C19                               #Play bow pulling SFE
+3 p- VeilSnipe_011.png
+7 p- VeilSnipe_012.png
+10 p- VeilSnipe_013.png
+3 p- VeilSnipe_014.png
+C05                               #Call spell associated with equipped weapon
+1 p- VeilSnipe_015.png
+C01                               #NOP
+2 p- VeilSnipe_015.png
+C06                               #Begin opponent's turn after hit.next code 0D.
+4 p- VeilSnipe_016.png
+C0D                               #End of dodge animation. preceeded by 0x06
+~~~
+/// - End of animation

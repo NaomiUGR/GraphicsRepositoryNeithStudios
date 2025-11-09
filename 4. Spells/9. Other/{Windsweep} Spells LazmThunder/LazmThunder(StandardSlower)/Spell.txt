@@ -1,0 +1,294 @@
+C000040                               #Scrolls the screen from being centered on the attacker to being centered on the defender
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C100529                               #Background brightness and opacity XX
+O Spell_o_000.png
+B LTBlank.png
+5
+C012848       
+O Spell_o_000.png
+B LT1.png
+1
+O Spell_o_000.png
+B LT2.png
+1
+O Spell_o_000.png
+B LT3.png
+1
+O Spell_o_000.png
+B LT4.png
+1
+O Spell_o_000.png
+B LT5.png
+1
+O Spell_o_000.png
+B LT6.png
+1
+O Spell_o_000.png
+B LT7.png
+1
+O Spell_o_000.png
+B LT8.png
+1
+C012848
+O Spell_o_000.png
+B LT9.png
+1
+O Spell_o_000.png
+B LT10.png
+1
+O Spell_o_000.png
+B LT11.png
+1
+O Spell_o_000.png
+B LT12.png
+1
+O Spell_o_000.png
+B LT13.png
+1
+O Spell_o_000.png
+B LT14.png
+1
+O Spell_o_000.png
+B LT15.png
+1
+O Spell_o_000.png
+B LT16.png
+1
+O Spell_o_000.png
+B LT17.png
+1
+C012848
+O Spell_o_000.png
+B LT18.png
+1
+O Spell_o_000.png
+B LT19.png
+1
+O Spell_o_000.png
+B LT20.png
+1
+O Spell_o_000.png
+B LT21.png
+1
+O Spell_o_000.png
+B LT22.png
+1
+O Spell_o_000.png
+B LT23.png
+1
+O Spell_o_000.png
+B LT24.png
+1
+O Spell_o_000.png
+B LT25.png
+1
+O Spell_o_000.png
+B LT26.png
+1
+O Spell_o_000.png
+B LT27.png
+1
+O Spell_o_000.png
+B LT28.png
+1
+O Spell_o_000.png
+B LT29.png
+1
+O Spell_o_000.png
+B LT30.png
+1
+O Spell_o_000.png
+B LT31.png
+1
+O Spell_o_000.png
+B LT32.png
+1
+O Spell_o_000.png
+B LT33.png
+1
+O Spell_o_000.png
+B LT34.png
+1
+O Spell_o_000.png
+B LT35.png
+1
+O Spell_o_000.png
+B LT36.png
+1
+O Spell_o_000.png
+B LT37.png
+1
+O Spell_o_000.png
+B LT38.png
+1
+O Spell_o_000.png
+B LT39.png
+1
+O Spell_o_000.png
+B LT40.png
+1
+O Spell_o_000.png
+B LT41.png
+1
+O Spell_o_000.png
+B LT42.png
+1
+O Spell_o_000.png
+B LT43.png
+1
+O Spell_o_000.png
+B LT44.png
+1
+O Spell_o_000.png
+B LT45.png
+1
+O Spell_o_000.png
+B LT46.png
+1
+C101029                               #Background brightness and opacity XX
+O Spell_o_000.png
+B LTBlank.png
+4
+C02D248                             	#Sound
+O Spell_o_000.png
+B LT51.png
+1
+O Spell_o_000.png
+B LT52.png
+1
+O Spell_o_000.png
+B LT53.png
+1
+O Spell_o_000.png
+B LT54.png
+1
+O Spell_o_000.png
+B LT55.png
+1
+O Spell_o_000.png
+B LT56.png
+1
+O Spell_o_000.png
+B LT57.png
+1
+O Spell_o_000.png
+B LT58.png
+1
+O Spell_o_000.png
+B LT59.png
+1
+O Spell_o_000.png
+B LT60.png
+1
+O Spell_o_000.png
+B LT61.png
+1
+O Spell_o_000.png
+B LT62.png
+1
+O Spell_o_000.png
+B LT63.png
+1
+O Spell_o_000.png
+B LT64.png
+1
+C02D248                              	#Sound
+O Spell_o_000.png
+B LT65.png
+1
+O Spell_o_000.png
+B LT66.png
+1
+O Spell_o_000.png
+B LT67.png
+1
+O Spell_o_000.png
+B LT68.png
+1
+O Spell_o_000.png
+B LT69.png
+1
+O Spell_o_000.png
+B LT70.png
+1
+O Spell_o_000.png
+B LT71.png
+1
+O Spell_o_000.png
+B LT72.png
+1
+O Spell_o_000.png
+B LT73.png
+1
+O Spell_o_000.png
+B LT74.png
+1
+O Spell_o_000.png
+B LT75.png
+1
+O Spell_o_000.png
+B LT76.png
+1
+O Spell_o_000.png
+B LT77.png
+1
+O Spell_o_000.png
+B LT78.png
+1
+~
+C0011A48                              	#SoundBoltingCrash
+O Spell_o_000.png
+B LT79.png
+1
+O Spell_o_000.png
+B LT80.png
+1
+O Spell_o_000.png
+B LT81.png
+1
+O Spell_o_000.png
+B LT82.png
+1
+O Spell_o_000.png
+B LT83.png
+1
+O Spell_o_000.png
+B LT84.png
+1
+O Spell_o_000.png
+B LT85.png
+1
+O Spell_o_000.png
+B LT86.png
+1
+C00001A 
+C00001F 
+C000051
+O Spell_o_000.png
+B LT87.png
+1
+O Spell_o_000.png
+B LT88.png
+1
+O Spell_o_000.png
+B LT89.png
+1
+O Spell_o_000.png
+B LT90.png
+1
+O Spell_o_000.png
+B LT91.png
+1
+O Spell_o_000.png
+B LT92.png
+1
+C000053	#Stretch Back and End 

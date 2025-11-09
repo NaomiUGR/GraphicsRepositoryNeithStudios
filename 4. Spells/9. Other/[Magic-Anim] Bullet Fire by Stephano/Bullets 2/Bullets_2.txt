@@ -1,0 +1,97 @@
+#######################################################
+#
+#When importing to FEditorAdv delete # and after each line.
+#######################################################
+/// - Start Animation
+C00                               #NOP
+C00                               #NOP
+C00                               #NOP
+C00                               #NOP
+C00                               #NOP
+C020948                               #Sound 521 SE:@C85_1B
+O  p- Bullets_2_o_000.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_002.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_003.png
+B  p- Bullets_2_b_001.png
+1
+C020948                               #Sound 521 SE:@C85_1B
+O  p- Bullets_2_o_000.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_002.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_003.png
+B  p- Bullets_2_b_001.png
+1
+C020948                               #Sound 521 SE:@C85_1B
+O  p- Bullets_2_o_000.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_002.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_003.png
+B  p- Bullets_2_b_001.png
+1
+C020948                               #Sound 521 SE:@C85_1B
+O  p- Bullets_2_o_000.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_002.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_003.png
+B  p- Bullets_2_b_001.png
+1
+C020948                               #Sound 521 SE:@C85_1B
+O  p- Bullets_2_o_000.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_002.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_003.png
+B  p- Bullets_2_b_001.png
+1
+C020948                               #Sound 521 SE:@C85_1B
+O  p- Bullets_2_o_000.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_002.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_003.png
+B  p- Bullets_2_b_001.png
+1
+C020948                               #Sound 521 SE:@C85_1B
+O  p- Bullets_2_o_000.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_002.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_003.png
+B  p- Bullets_2_b_001.png
+1
+C020948                               #Sound 521 SE:@C85_1B
+O  p- Bullets_2_o_000.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_002.png
+B  p- Bullets_2_b_001.png
+1
+O  p- Bullets_2_o_003.png
+B  p- Bullets_2_b_001.png
+1
+C51                               #Show brief white flash animation. Do NOT USE because conflict skill animation. alternative is C39.
+C1F                               #Play a hit tone (requires 1A just before)
+C1A                               #Required before 1F or miss termination branch
+~~~                               #miss terminator
+C40                               #Scrolls the screen from being centered on the attacker to being centered on the defender
+C14                               #Heavy vibration of screen
+/// - End of animation

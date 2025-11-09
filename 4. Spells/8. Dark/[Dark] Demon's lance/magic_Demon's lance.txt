@@ -1,0 +1,243 @@
+C000040
+C101029
+C02E248
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_001.png
+16
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_002.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_003.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_002.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_003.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_002.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_003.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_002.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_003.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_004.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_003.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_004.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_003.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_004.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_003.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_004.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_005.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_004.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_005.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_004.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_005.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_004.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_005.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_004.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_005.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_004.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_005.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_006.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_007.png
+1
+
+C000042
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_008.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_009.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_010.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_001.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_011.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_012.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_013.png
+1
+
+C00001A
+~~~
+C00001F
+C00F848
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_014.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_015.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_016.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_017.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_018.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_019.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_020.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_021.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_022.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_023.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_024.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_025.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_026.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_027.png
+1
+
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_001.png
+1
+
+C0C0329
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_001.png
+1
+
+C090629
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_001.png
+1
+
+C060929
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_001.png
+1
+
+C030C29
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_001.png
+1
+
+C010F29
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_001.png
+1
+
+C001029
+O magic_Demon's lance_o_000.png
+B magic_Demon's lance_b_001.png
+1
+
+/// - End of animation

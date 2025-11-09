@@ -1,0 +1,291 @@
+#######################################################
+#
+#When importing to CSA_Creator delete # and after each line.
+#######################################################
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000000                               #NOP
+C000040                               #Scrolls the screen from being centered on the attacker to being centered on the defender
+C02ED48                               #Sound Magic Shine
+C000053                               #screen stretching YY
+C101029                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn1.png
+1
+C100F29                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn2.png
+1
+C100E29                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn3.png
+1
+C100D29                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn4.png
+1
+C100C29                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn5.png
+1
+
+O Spell_o_000.png
+B emn6.png
+1
+
+O Spell_o_000.png
+B emn7.png
+1
+C100B29                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn8.png
+1
+                            #Background brightness and opacity XX
+O Spell_o_000.png
+B emn9.png
+1
+
+O Spell_o_000.png
+B emn10.png
+1
+C100A29                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn11.png
+1
+
+O Spell_o_000.png
+B emn12.png
+1
+
+O Spell_o_000.png
+B emn13.png
+1
+C100929                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn14.png
+1
+
+O Spell_o_000.png
+B emn15.png
+1
+
+O Spell_o_000.png
+B emn16.png
+1
+C100829                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn17.png
+1
+
+O Spell_o_000.png
+B emn18.png
+1
+
+O Spell_o_000.png
+B emn19.png
+1
+C100729                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn20.png
+1
+
+O Spell_o_000.png
+B emn21.png
+1
+
+O Spell_o_000.png
+B emn22.png
+1
+
+O Spell_o_000.png
+B emn23.png
+1
+C100629                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn24.png
+1
+
+O Spell_o_000.png
+B emn25.png
+1
+
+O Spell_o_000.png
+B emn26.png
+1
+C100529                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn27.png
+1
+C100429                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn28.png
+1
+C100329                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn29.png
+1
+C100229                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn30.png
+1
+C100129                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn31.png
+1
+C100029                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn32A.png
+5
+
+C00F548                               #Sound Thunderstorm Strike
+C100929                              #Background brightness and opacity XX
+O Spell_o_000.png
+B Flash1.png
+3
+O Spell_o_000.png
+B Flash2.png
+3
+O Spell_o_000.png
+B Flash3.png
+3
+C100029                              #Background brightness and opacity XX
+O Spell_o_000.png
+B white.png
+10
+C013048                               #Sound Fenrir
+C000153                               #screen stretching YY
+C100529                              #Background brightness and opacity XX
+O Spell_o_000.png
+B emn32B.png
+3
+
+O Spell_o_000.png
+B emn33.png
+3
+
+O Spell_o_000.png
+B emn34.png
+3
+
+O Spell_o_000.png
+B emn35.png
+3
+
+O Spell_o_000.png
+B emn36.png
+3
+
+O Spell_o_000.png
+B emn37.png
+3
+
+O Spell_o_000.png
+B emn38.png
+3
+
+O Spell_o_000.png
+B emn39.png
+3
+
+O Spell_o_000.png
+B emn40.png
+3
+
+O Spell_o_000.png
+B emn41.png
+3
+C000053                               #screen stretching YY
+C100029                              #Background brightness and opacity XX
+O Spell_o_000.png
+B white.png
+2
+
+C00001A                               #Required before 1F or miss termination branch
+C00001F                               #Play a hit tone (requires 1A just before)
+~                               #miss terminator
+C02C348                               #Sound Aura Strike
+C100529                              #Background brightness and opacity XX
+O Spell_o_000.png
+B Flow1.png
+1
+O Spell_o_000.png
+B Flow2.png
+1
+C100929 
+O Spell_o_000.png
+B Flow3.png
+1
+O Spell_o_000.png
+B Flow4.png
+1
+C100B29                       
+O Spell_o_000.png
+B Flow5.png
+1                           #Background brightness and opacity XX
+O Spell_o_000.png
+B Flow6.png
+1
+C100D29 
+O Spell_o_000.png
+B Flow1.png
+1
+C100F29 
+O Spell_o_000.png
+B Flow2.png
+1
+O Spell_o_000.png
+B Flow3.png
+1
+C100929                            #Background brightness and opacity XX
+O Spell_o_000.png
+B Flow4.png
+1
+O Spell_o_000.png
+B Flow5.png
+1
+C0D1029 
+O Spell_o_000.png
+B Flow6.png
+1
+O Spell_o_000.png
+B Flow1.png
+1
+C0A1029 
+O Spell_o_000.png
+B Flow2.png
+1
+O Spell_o_000.png
+B Flow3.png
+1      
+C081029 
+O Spell_o_000.png
+B Flow4.png
+1      
+O Spell_o_000.png
+B Flow5.png
+1
+C081029  
+O Spell_o_000.png
+B Flow6.png
+1
+O Spell_o_000.png
+B Flow1.png
+1
+C051029 
+O Spell_o_000.png
+B Flow2.png
+1
+O Spell_o_000.png
+B Flow3.png
+1
+
+
+/// - End of animation
